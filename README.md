@@ -1,10 +1,27 @@
-# Field Guide to the Flora of the Zone — transfer package
+# Field Guide to the Flora of the Zone
+
+A field guide app for identifying plants found in S.T.A.L.K.E.R. 2: Heart
+of Chornobyl - 152 species, real-world reference photos, and a
+Pokedex-style collection tracker.
+
+## Just want to run it?
+
+Download the latest `.zip` from the
+**[Releases page](https://github.com/TheQuantumMango/ZoneFlora/releases)**,
+extract it anywhere, and double-click `FieldGuide.exe` inside the
+extracted folder. No Python, no setup, nothing else to install.
+
+Everything below this point is the source code - only relevant if you
+want to run it from Python directly or modify it yourself.
+
+---
 
 This is the complete source for the guidebook app (a PySide6 desktop app,
 working title "STALKER2FieldGuide" / "FieldGuide"), minus everything that
-can be regenerated: no `build/`, no `dist/`, no compiled `.exe`. (A local
-`.venv` may exist alongside this if you've already run setup - safe to
-delete and recreate if you ever want a clean environment.)
+can be regenerated: no `build/`, no `dist/`, no compiled `.exe` (get
+those from Releases instead - see above). A local `.venv` may exist
+alongside this if you've already run setup - safe to delete and recreate
+if you ever want a clean environment.
 
 ## License & asset rights
 
@@ -132,7 +149,14 @@ identified as SIRCAA-only landscaping before this pass):
 The app opens on the Visual ID Gallery by default (not the book view),
 with a one-time welcome dialog for first-time users.
 
-## Setup in the new workspace
+## Running from source
+
+Easiest: double-click `run.bat`. On first run it checks for Python,
+creates a local `.venv`, and installs dependencies automatically; every
+run after that just launches the app. If Python isn't found, it'll tell
+you where to get it (python.org) instead of failing silently.
+
+To do it manually instead:
 
 ```
 cd guidebook
@@ -140,8 +164,6 @@ python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 .venv\Scripts\python main.py
 ```
-
-(or double-click `run.bat` after the venv is created)
 
 ## Known gaps (work in progress)
 
