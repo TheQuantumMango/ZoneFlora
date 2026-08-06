@@ -1,208 +1,54 @@
 # Field Guide to the Flora of the Zone
 
 A field guide app for identifying plants found in S.T.A.L.K.E.R. 2: Heart
-of Chornobyl - 152 species, real-world reference photos, and a
-Pokedex-style collection tracker.
+of Chornobyl - 152 species, real-world and game-texture reference photos, and a
+Pokédex-style collection tracker.
 
-## Just want to run it?
 
-Download the latest `.zip` from the
+To run it, download the latest `.zip` from the
 **[Releases page](https://github.com/TheQuantumMango/ZoneFlora/releases)**,
-extract it anywhere, and double-click `FieldGuide.exe` inside the
-extracted folder. No Python, no setup, nothing else to install.
+extract it anywhere, and double-click `FieldGuide.exe`.
 
-Everything below this point is the source code - only relevant if you
-want to run it from Python directly or modify it yourself.
-
----
-
-This is the complete source for the guidebook app (a PySide6 desktop app,
-working title "STALKER2FieldGuide" / "FieldGuide"), minus everything that
-can be regenerated: no `build/`, no `dist/`, no compiled `.exe` (get
-those from Releases instead - see above). A local `.venv` may exist
-alongside this if you've already run setup - safe to delete and recreate
-if you ever want a clean environment.
 
 ## License & asset rights
 
-This is an unofficial, non-commercial fan project - not affiliated with
+This is an unofficial, non-commercial fan project not affiliated with
 or endorsed by GSC Game World. The `LICENSE` file's MIT terms cover the
 original source code only. The game textures in `data/photos/` are
 extracted from S.T.A.L.K.E.R. 2: Heart of Chornobyl and remain GSC's
 property; the real-world `*_web.*` reference photos carry their own
 source licenses (mostly Wikimedia Commons, noted where sourced below);
 and `data/plants.json`'s identification writeups are derivative of both.
-See the NOTICE section at the bottom of `LICENSE` for the full breakdown.
+See the NOTICE section at the bottom of `LICENSE` for additional details.
 
-## What's here
-
-- `main.py` — entry point
-- `app/` — all application modules: models, storage, pagination, main
-  window, plant card widget, page widget, search results, image loading,
-  the collection (Pokedex-style) view, and stats (discovery breakdown +
-  field journal export)
-- `data/plants.json` — the plant catalog (152 entries: 139 built from the
-  `plant_textures` reference folder, plus a sunflower entry, two
-  anomaly-lore entries, a Larix decidua entry split off from the Picea
-  abies bundle, a Dipsacus fullonum (teasel) entry split off from Achillea
-  borealis, several "Unidentified" entries for stray textures that
-  couldn't be matched to a real species, and five ornamental/landscaping
-  entries identified from real-world SIRCAA-location photos rather than
-  in-game textures (see "SIRCAA ornamentals" below))
-- `data/photos/` — game texture diffuse/color images plus real-world
-  reference photos (`<plant-id>_web.<ext>`) for every identified species,
-  renamed `<plant-id>_NN.ext` / `<plant-id>_web.ext`. Normal maps, SSS
-  maps, and other technical texture variants were filtered out - only
-  images meant to be looked at made the cut.
-- `data/progress.json` — saved seen/note state + last-page position
-- `requirements.txt` — the one dependency (`PySide6>=6.6`)
-- `run.bat` — launches via a local `.venv` (see setup below)
-- `FieldGuide.spec` — PyInstaller spec used to build the `.exe` (kept for
-  reference; you don't need it unless you want to rebuild the executable)
-- `archive/` — historical working files from building the catalog (old
-  web-photo download scripts, logs, and URL mappings). Nothing in here is
-  needed to run the app - kept only as a record of how the web photos were
-  sourced, in case that's ever useful again. Safe to delete whenever you
-  want.
-
-## Plant data model
-
-Each entry in `plants.json` has a `photo_filenames` list - a plant can
-have any number of reference photos, typically the in-game texture(s)
-followed by a real-world reference photo (`..._web.jpg`). `app/plant_card.py`
-shows a `< Photo` / `Photo >` pair under the main image (and inside the
-zoom dialog) to page through them; the buttons hide themselves when a
-plant only has 0 or 1 photo.
-
-Three extra flags per entry:
-- `anomalous` (bool) — marks entries tied to an in-game anomaly rather
-  than ordinary flora. These render with an amber border and a
-  "⚠ ANOMALOUS SPECIMEN" badge in the guide.
-- `edible` (bool) — marks the "Foodstuffs" entries. Drives the "Show only
-  foodstuffs" checkbox filter in the sidebar.
-- `ornamental` (bool) — marks cultivated/landscaping plants (SIRCAA
-  hedging, topiary, potted interior plants) rather than wild Zone flora.
-  These render with a steel-blue border and a "🌿 ORNAMENTAL —
-  LANDSCAPING, NOT WILD ZONE FLORA" badge — a different color from the
-  anomalous amber so the two categories stay visually distinct at a
-  glance, but with the same 2px-border treatment so both still read as
-  "not an ordinary wild entry."
-
-Pagination (`app/pagination.py`) is one plant per page (`MAX_PER_PAGE = 1`).
-
-## SIRCAA ornamentals
-
-A batch of real-world (non-texture) photos taken around the SIRCAA
-location, prefixed `SIRCAA*`, surfaced several campus landscaping plants
-that don't belong in the "wild Zone flora" category the rest of the
-catalog covers. Two matched existing wild-flora entries and were added as
-extra sighting photos only (no new entries, no `ornamental` flag):
-
-- **European beech** (`Fagus sylvatica`) — wavy-toothed leaves at the base
-  of a birch trunk.
-- **Silver birch** (`Betula pendula`) — white peeling bark, matches the
-  existing entry.
-
-Five are landscaping/ornamental plants, each flagged `ornamental: true`
-(joining the pre-existing `Thuja occidentalis`, which was already
-identified as SIRCAA-only landscaping before this pass):
-
-- **Common boxwood** (`Buxus sempervirens`, new entry) — clipped hedges
-  and dome/spire topiary. High confidence.
-- **Wild privet** (`Ligustrum vulgare`, new entry) — small twiggy
-  foundation-hedge shrub photographed at night by a SIRCAA entrance sign;
-  leaf shape and growth habit match, but the photo's too dark to call
-  this airtight.
-- **Unidentified fern (ornamental)** (new entry) — a cultivated fern on a
-  SIRCAA green-wall trellis. Deliberately left unidentified to species:
-  its fronds are broader and more widely spaced than the existing wild
-  bracken (`Pteridium aquilinum`) entry, so it's a different plant, but
-  no confident cultivar ID was made from the photo alone.
-- **Areca palm** (`Dypsis lutescens`, new entry) — potted interior palm
-  in a SIRCAA corridor. Medium confidence; a common office palm, but
-  species-level palm ID from a single photo is inherently approximate.
-- **American arborvitae** (`Thuja occidentalis`, pre-existing entry) —
-  now also flagged `ornamental` and given the new badge/border treatment
-  retroactively, since it was already documented as SIRCAA-only
-  landscaping.
 
 ## Sidebar features
 
 - **Search** — live text search across common name, family, genus,
   species, description, and your own field notes.
-- **Show only foodstuffs / anomalous / ornamental** — three checkbox
-  filters (edible/Foodstuffs entries, `anomalous`-flagged entries,
-  `ornamental`-flagged entries) that all combine with each other and
-  with the search text - e.g. searching "palm" with "Show only
-  ornamental" checked narrows to ornamental entries matching "palm".
+- **Show only foodstuffs / anomalous / ornamental** checkbox
+  filters.
 - **Collection View** — a Pokedex-style grid of all 152 species. Seen
   entries show their real-world reference photo and name; unseen entries
   show a grayscale silhouette and "???". Click any tile to jump straight
   to that page. Shows a live "X / 152 discovered" counter, plus a stats
-  breakdown header (overall / foodstuffs / anomalous / ornamental /
-  families-complete progress) with a "📥 Download Stats" button to save
+  breakdown header with a "📥 Download Stats" button to save
   that breakdown as a `.png` (shareable image) or `.txt`.
 - **Export Field Journal** — saves every logged species plus your field
   notes, grouped by family, to a `.txt` file - a shareable/backupable
   record of your progress.
 
-The app opens on the Visual ID Gallery by default (not the book view),
-with a one-time welcome dialog for first-time users.
-
-## Running from source
-
-Easiest: double-click `run.bat`. On first run it checks for Python,
-creates a local `.venv`, and installs dependencies automatically; every
-run after that just launches the app. If Python isn't found, it'll tell
-you where to get it (python.org) instead of failing silently.
-
-To do it manually instead:
-
-```
-cd guidebook
-python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
-.venv\Scripts\python main.py
-```
 
 ## Known gaps (work in progress)
 
-- Most descriptions are still placeholder text (one generic sentence
-  each) - none have been fact-checked or written in final voice yet.
-  Exceptions: the two anomalous entries (Papaver rhoeas var.
-  somniferoides / "Poppy Field," and Zonanthus occultodora / "Weird
-  Flower") have fully written, researched descriptions.
-- Two entries have no in-game texture at all: Siberian elm (its only
-  texture is a mislabeled willow-leaf sprig - see "Data outliers" below)
-  and European woodsorrel (no texture was ever captured for it). Both
-  now have a web reference photo standing in.
-- `Abies alba` was relabeled to Picea abies (Norway spruce) per its own
-  source folder's note that it isn't really fir. The 23-image bundle has
-  since been split by in-game visual matching: images 1-20, 22, and 23 are
-  now European larch (Larix decidua), image 21 stays as Picea abies. See
-  "Data outliers" below.
+- Most descriptions are still placeholder text.
+- `Abies alba` was relabeled to Picea abies (Norway spruce) and European larch (Larix decidua).
 - `Pinus sp.` has been identified to species as Scots pine (Pinus
   sylvestris) - the dominant pine of Ukrainian Polissia and the best match
   for the cone/needle shapes visible across its 56-image texture set.
 - `Larix decidua` (new entry, split off from the old Picea/Abies bundle).
 - The Poppy Field anomaly's flora was relabeled from Papaver somniferum
   to **Papaver rhoeas var. somniferoides** (see "Data outliers" below).
-- `Quercus rubra` ("Northern red oak") has been retired - it never really
-  showed oak, and the real English oak (Quercus robur) is already
-  catalogued separately with 35 confirmed texture images. See "Data
-  outliers" below.
-- Two new "Unidentified" entries were added for stray textures that don't
-  match any real species with confidence: an unidentified tree (the
-  willow-like sprig formerly miscatalogued as Quercus rubra) and an
-  unidentified forb (a heavily composited image formerly miscatalogued as
-  the second Achillea borealis photo, apparently blending several
-  different plants together). These join the two pre-existing
-  "Unidentified" placeholders (an eelgrass-like grass, a hop-like shrub).
-- ~8 mushroom/lichen/moss entries use informal genus/family placeholders
-  (e.g. "Fungi", "Unclassified") instead of real binomials, since they
-  weren't identified to species. These are a different, deliberate
-  category from the "Unidentified" family above (non-vascular groupings
-  vs. genuinely-unidentified vascular plants).
 - "Found growing near CNPP (2026)." has been added to any entry whose
   species shows up either in the original folder notes' "(NPP)" markers,
   or as a confirmed observation in iNaturalist data for the CNPP grounds
@@ -215,67 +61,9 @@ python -m venv .venv
   textured entry, but it turns out to also be the plant growing in the
   center of the Achillea millefolium texture (mislabeled as yarrow) -
   that image has been added to the Hypericum entry too.
-- Two small OneDrive sync-artifact files
-  (`.moss-various_03.png.zXtD5w`, `.salix-...uZcV70`) are sitting in
-  `data/photos/` unused - they look like transient sync conflict copies,
-  not real content. Harmless either way, but flagging in case OneDrive
-  prompts about them.
-- To rebuild the standalone `.exe`: `pip install pyinstaller`, then
-  `pyinstaller FieldGuide.spec` from this folder.
-- Confirmed downloaded and correctly wired in: Clinopodium brownei,
-  Hepatica nobilis, Dipsacus fullonum, Anthriscus cerefolium, Rubus
-  caesius, Paris quadrifolia, Heracleum sosnowskyi, Campanula
-  rapunculoides, Equisetum pratense, Vicia cracca, Ulmus glabra,
-  Persicaria amphibia, Sonchus oleraceus (all newly added), plus
-  Nymphaea candida, Salix rosmarinifolia, Bryum caespiticium, Galium
-  aparine, and Glechoma hederacea (all replaced) - no action needed on
-  any of these anymore.
-- A later integrity check (data/plants.json references vs. what's
-  actually on disk) found that Alopecurus sp. and Cyperus fuscus's web
-  photos, despite the note above, were missing from `data/photos/` -
-  likely lost in an OneDrive sync gap at some point. Both re-sourced from
-  Wikimedia Commons (CC BY-SA) and re-saved as `alopecurus-sp_web.jpg`
-  and `cyperus-fuscus_web.jpg`. Prunus padus's web photo (previously
-  flagged as still needing a download) was fetched from the
-  already-verified Donetsk-photographed source and saved as
-  `prunus-padus_web.jpg`. All three confirmed present on disk now - if
-  this note is ever wrong again, trust the disk over the doc.
-- Checked whether Japanese/Boston ivy (*Parthenocissus tricuspidata*)
-  might better match any texture currently filed as English ivy (Hedera
-  helix) or as one of the Acer maples. No clear match found: the ivy
-  textures show smooth (non-toothed) leaf margins consistent with true
-  Hedera helix, and the maple leaves in the shared composite sheet (see
-  above) show genuine 5-lobed, deeply-cut palmate shape rather than
-  Boston ivy's shallower 3-lobed, toothed leaf. Several of these
-  textures are heavily degraded/mirrored, though, so this isn't a fully
-  confident ruling-out - just nothing found to justify a change.
-
-## Data outliers worth a second look
-
-See `CHANGELOG.md` for a scannable table of every ID change (old → new,
-why, confidence) if you just want to verify what changed without reading
-the prose below.
-
 - **Robinia pseudoacacia**: source folder called it "Honey locust," which
   is actually a different tree (Gleditsia triacanthos). Catalogued as
   "Black locust," the correct common name for Robinia pseudoacacia.
-- **Ulmus pumila**: its only candidate texture was a willow leaf sprig
-  (see the Quercus rubra note below, which used the same image) - not
-  elm-shaped at all, so Siberian elm was left with no game texture,
-  relying on its web photo only.
-- **Clinopodium brownei ⇄ Euphorbia amygdaloides, resolved back to
-  Clinopodium**: originally catalogued as Browne's savory, an American
-  wetland mint that didn't fit a Ukraine-set catalog. The folder's
-  "(sputum-woodice)" note was read as a garbled "spurge-woodice" →
-  **wood spurge** (*Euphorbia amygdaloides*) and relabeled accordingly.
-  But re-examining the actual texture (a grid of small seedlings with
-  simple paired oval leaves) found it doesn't match wood spurge's
-  rosetted leaves and cup-shaped cyathia at all - it does genuinely
-  support Clinopodium brownei. Reverted back. The mismatched
-  wood-spurge web photo was removed entirely rather than kept on a
-  now-wrong entry; Clinopodium brownei has no web photo yet. Its
-  American nativity remains geographically unexplained, but the image
-  itself backs this ID over the alternative.
 - **Campsis radicans** (trumpet creeper) and **Thuja occidentalis**
   (American arborvitae): both North American natives. Trumpet creeper is
   specifically confirmed as naturalized/cultivated in parts of Europe as
@@ -286,8 +74,7 @@ the prose below.
   full iNaturalist CNPP species list looking for a better match; nothing
   in that list is a clearly better fit for a climbing/vining habit, and
   the leaflet shape and serration are actually reasonably consistent with
-  true Campsis radicans (contrary to an earlier note calling it "generic
-  serrated oval leaves"). Left as-is, per the user's own prior conclusion.
+  true Campsis radicans. 
 - **Pimpinella anisum → Anthriscus cerefolium**: the source texture
   doesn't show anise's characteristic heterophylly (rounded, coarsely
   toothed basal leaves alongside finely cut upper leaves) - only an
@@ -528,72 +315,6 @@ the prose below.
   petaled *N. candida* the entry is now specifically named for. A
   better-matched photo has been sourced (see missing web photos below)
   and should overwrite the existing file under the same name.
-
-## Flags from genus-level iNaturalist cross-check
-
-Two passes so far. The first compared every genus against a ~184-species
-iNaturalist list for a tight CNPP bounding box; a second, larger pass
-compared against a 513-species list from a much bigger radius (~17.4km)
-centered nearby. The bigger list is more reliable - fewer false "not
-found locally" flags from small-area sampling gaps.
-
-**Acted on** (from either pass - see "Data outliers" above for full
-reasoning on each):
-- Achillea borealis → merged into Achillea millefolium
-- Euphorbia amygdaloides → reverted to Clinopodium brownei
-- Heracleum mantegazzianum → Heracleum sosnowskyi (Sosnowsky's hogweed,
-  the actual dominant invasive giant hogweed in Ukraine/Russia; the
-  Western European mantegazzianum wasn't found in the expanded extent
-  at all)
-- Equisetum laevigatum → Equisetum pratense (laevigatum is a North
-  American species with no business in Ukraine - likely a straight
-  misidentification; pratense is confirmed locally and sits alongside
-  the already-catalogued E. arvense without redundancy)
-- Campanula tatrae → Campanula rapunculoides (tatrae is a narrow Tatra
-  Mountains endemic, essentially impossible near the CNPP; rapunculoides
-  is the most common of four locally-confirmed Campanula species and a
-  reasonable, though not certain, leaf match - C. patula, C.
-  rotundifolia, and C. persicifolia remain worth a second look if a
-  better leaf/flower match turns up)
-
-**Six flagged species, looked at more closely and resolved:**
-- **Vicia incana → Vicia cracca (tufted vetch)**: re-examined the actual
-  texture - the leaflets look plain green, not grey-downy/hoary, which
-  argues against "incana" on its own name's terms. Cracca is common
-  locally and its many small oval leaflets match the texture well.
-- **Salix sp. (2)**: left as unidentified to species (too many similar
-  local willows to commit confidently from leaf shape alone), but the
-  texture's narrow-elongated, finely-toothed leaves are a reasonable,
-  non-certain match for Salix triandra (almond willow), noted in the
-  description.
-- **Ulmus pumila → Ulmus glabra (wych elm)**: no texture to compare
-  either way (this entry never had a real in-game image), but pumila
-  wasn't found locally while glabra was, alongside the already-catalogued
-  U. laevis. Swapped on range evidence alone.
-- **Persicaria glabra → Persicaria amphibia (water knotweed)**: the
-  texture doesn't clearly distinguish between the two (both have similar
-  narrow lance-shaped leaves and pink flower spikes), so this swap
-  leaned mainly on amphibia being the far more expected Eurasian wetland
-  species locally, versus glabra's more warm-temperate/pantropical
-  range.
-- **Oxalis acetosella - kept as-is**: no texture to compare, and despite
-  not showing up in the expanded extent (Oxalis stricta/dillenii did
-  instead), acetosella is common and easily overlooked in forest floor
-  surveys - more likely a small-scale sampling gap than an actual error.
-- **Sonchus arvensis var. maritimus → Sonchus oleraceus (common
-  sow-thistle)**: the texture's spiny pinnatifid leaves fit either
-  species about equally well, so this swap was driven by habitat
-  plausibility - a coastal/saline-adapted variety has no business
-  inland at the CNPP, and oleraceus is confirmed locally and ubiquitous.
-
-**Resolved this pass (Turn 6/7 - taxonomic-plausibility audit):**
-- **Nymphaea candida vs. alba - resolved, kept as candida.** User
-  confirmed N. alba locally but wants N. candida kept as the ID
-  regardless (the smaller flower and tighter petal count are a cleaner
-  visual match, and candida reads better than the coarser, sprawling
-  alba). The entry's description now documents this contradiction
-  directly, framed as "perhaps just another small working of the Zone"
-  rather than a correction.
 - **Humulus lupulus var. lupuloides → Humulus lupulus**: dropped the
   variety tag. Var. lupuloides is specifically the North American
   variety of common hop (eastern US/Canada); European wild hop is the
@@ -610,52 +331,17 @@ reasoning on each):
   European range - the entry's own existing reference photo showed an
   obviously wrong habitat (savanna bunchgrass, non-European setting).
   The dense soft cylindrical seed spikes in the actual game texture
-  match Alopecurus, a common Eurasian meadow grass, much better. New
-  reference photo sourced and verified.
+  match Alopecurus, a common Eurasian meadow grass, much better. 
 - **Cyperus rotundus → Cyperus fuscus (brown flatsedge)**: rotundus's
   native range only reaches as far north as France/Austria and it's not
   cold-tolerant enough for Ukraine's continental climate. No Cyperus
   species turned up at all in the local iNat extent (likely a sampling
   gap - the genus is well-supported visually by the texture's umbellate
   reddish-brown spikelet clusters). Swapped to C. fuscus, a cold-hardy
-  Eurasian wetland sedge with matching spikelet coloring. New reference
-  photo sourced and verified.
+  Eurasian wetland sedge with matching spikelet coloring. 
 - **Dichondra repens (Kidney weed) → Glechoma hederacea (Ground ivy)**:
   Dichondra repens is native to Australia/New Zealand and isn't frost
   hardy - not viable in this climate at all. Glechoma hederacea is
   confirmed in the expanded local extent (7 observations) and its
   rounded, crenate-margined leaves are a strong match for the texture's
-  kidney-shaped, scallop-edged leaves. New reference photo needed - see
-  photo link list below.
-- **Clinopodium brownei - re-examined, kept as is (flagged only).**
-  Still geographically odd (native to the Americas, tropical/subtropical
-  and not cold-hardy), but no European Clinopodium species showed up in
-  the local iNat extent to swap to with confidence. Prunella vulgaris
-  (self-heal, also Lamiaceae) is a geographically-confirmed local
-  candidate with a similar leaf habit, but the texture shows only
-  leafless young sprigs with no flowers to confirm against - noted in
-  the entry as a possibility, not changed.
-
-**Lower-confidence, likely just sampling gaps rather than real errors**
-(from either pass): Erigeron canadensis, Senecio jacobaea, Picea abies
-vs. pungens, Tilia platyphyllos, Prunus cerasus/spinosa, Galium arvense,
-Acer platanoides, Trifolium repens, Plantago major, Bromus sterilis,
-Koeleria macrantha, Prunus cerasus/spinosa (matched only to the invasive
-Prunus serotina locally, which doesn't really argue against either).
-Acer platanoides in particular already has its own solid 21-image
-texture set independent of Acer negundo's, which argues against a
-mix-up there. Picea abies's image 21 was re-checked for blue-spruce
-coloring (Picea pungens is in the area) but it's another unresolvable
-noise-billboard texture, same issue as the rest of that tree bundle -
-inconclusive either way. Allium cepa/sativum and Solanum tuberosum are
-cultivated Foodstuffs crops, not expected to show up in wild observation
-data regardless of correctness.
-
-## Chats
-
-I couldn't find any exported Claude/Cowork chat files sitting alongside
-this project in the workspace — just the `guidebook` folder. If there are
-conversations elsewhere (e.g. claude.ai chat history) you want carried
-over, I don't have a way to pull those automatically; you'd need to export
-or paste them in manually, and I'm happy to fold a summary into this
-README once I see them.
+  kidney-shaped, scallop-edged leaves. 
