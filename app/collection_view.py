@@ -11,10 +11,13 @@ from PySide6.QtWidgets import (
     QLabel,
     QFrame,
     QPushButton,
+    QFileDialog,
+    QMessageBox,
 )
 
 from app.images import load_plant_pixmap, web_photo_index, loading_placeholder_pixmap
 from app.models import Plant
+from app.stats import compute_stats, format_stats_text
 
 THUMB_SIZE = (140, 100)
 COLUMNS = 5
@@ -95,6 +98,10 @@ class CollectionView(QScrollArea):
     def __init__(self, plants: List[Plant], parent=None):
         super().__init__(parent)
         self.setWidgetResizable(True)
+        # The full catalog, independent of whatever filtered subset rebuild()
+        # is later called with - the stats header always reflects true total
+        # progress, not just what's visible under an active search/filter.
+        self._all_plants = plants
 
         outer = QWidget()
         outer_layout = QVBoxLayout(outer)
@@ -111,6 +118,21 @@ class CollectionView(QScrollArea):
         header.addWidget(self.progress_label, stretch=1)
 
         outer_layout.addLayout(header)
+
+        stats_row = QHBoxLayout()
+        self._stats_frame = QFrame()
+        self._stats_frame.setObjectName("statsHeader")
+        stats_frame_layout = QVBoxLayout(self._stats_frame)
+        self.stats_label = QLabel()
+        self.stats_label.setObjectName("statsText")
+        stats_frame_layout.addWidget(self.stats_label)
+        stats_row.addWidget(self._stats_frame, stretch=1)
+
+        download_stats_button = QPushButton("📥 Download Stats")
+        download_stats_button.setToolTip("Save this stats breakdown as a .png or .txt file")
+        download_stats_button.clicked.connect(self._download_stats)
+        stats_row.addWidget(download_stats_button, alignment=Qt.AlignTop)
+        outer_layout.addLayout(stats_row)
 
         self._grid_container = QWidget()
         self._grid = QGridLayout(self._grid_container)
@@ -132,6 +154,9 @@ class CollectionView(QScrollArea):
 
         seen_count = sum(1 for p in plants if p.seen)
         self.progress_label.setText(f"{seen_count} / {len(plants)} species discovered")
+        # Stats always reflect the full catalog, not whatever filtered
+        # subset was just passed in - see _all_plants in __init__.
+        self.stats_label.setText(format_stats_text(compute_stats(self._all_plants)))
 
         # Widget/grid construction happens for every tile in one synchronous
         # pass - it's cheap (no image decoding here, just placeholders) and
@@ -165,3 +190,23 @@ class CollectionView(QScrollArea):
             if widget is not None:
                 widget.hide()
                 widget.deleteLater()
+
+    def _download_stats(self):
+        path, _ = QFileDialog.getSaveFileName(
+            self,
+            "Download Stats",
+            "field_guide_stats.png",
+            "PNG Image (*.png);;Text File (*.txt)",
+        )
+        if not path:
+            return
+
+        if path.lower().endswith(".txt"):
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(self.stats_label.text() + "\n")
+        else:
+            if not path.lower().endswith(".png"):
+                path += ".png"
+            self._stats_frame.grab().save(path, "PNG")
+
+        QMessageBox.information(self, "Download complete", f"Stats saved to:\n{path}")

@@ -6,12 +6,24 @@ can be regenerated: no `build/`, no `dist/`, no compiled `.exe`. (A local
 `.venv` may exist alongside this if you've already run setup - safe to
 delete and recreate if you ever want a clean environment.)
 
+## License & asset rights
+
+This is an unofficial, non-commercial fan project - not affiliated with
+or endorsed by GSC Game World. The `LICENSE` file's MIT terms cover the
+original source code only. The game textures in `data/photos/` are
+extracted from S.T.A.L.K.E.R. 2: Heart of Chornobyl and remain GSC's
+property; the real-world `*_web.*` reference photos carry their own
+source licenses (mostly Wikimedia Commons, noted where sourced below);
+and `data/plants.json`'s identification writeups are derivative of both.
+See the NOTICE section at the bottom of `LICENSE` for the full breakdown.
+
 ## What's here
 
 - `main.py` — entry point
 - `app/` — all application modules: models, storage, pagination, main
   window, plant card widget, page widget, search results, image loading,
-  and the collection (Pokedex-style) view
+  the collection (Pokedex-style) view, and stats (discovery breakdown +
+  field journal export)
 - `data/plants.json` — the plant catalog (152 entries: 139 built from the
   `plant_textures` reference folder, plus a sunflower entry, two
   anomaly-lore entries, a Larix decidua entry split off from the Picea
@@ -100,13 +112,25 @@ identified as SIRCAA-only landscaping before this pass):
 ## Sidebar features
 
 - **Search** — live text search across common name, family, genus,
-  species, and description.
-- **Show only foodstuffs** — checkbox filter for the edible/Foodstuffs
-  entries; combines with the search text if both are active.
+  species, description, and your own field notes.
+- **Show only foodstuffs / anomalous / ornamental** — three checkbox
+  filters (edible/Foodstuffs entries, `anomalous`-flagged entries,
+  `ornamental`-flagged entries) that all combine with each other and
+  with the search text - e.g. searching "palm" with "Show only
+  ornamental" checked narrows to ornamental entries matching "palm".
 - **Collection View** — a Pokedex-style grid of all 152 species. Seen
   entries show their real-world reference photo and name; unseen entries
   show a grayscale silhouette and "???". Click any tile to jump straight
-  to that page. Shows a live "X / 152 discovered" counter.
+  to that page. Shows a live "X / 152 discovered" counter, plus a stats
+  breakdown header (overall / foodstuffs / anomalous / ornamental /
+  families-complete progress) with a "📥 Download Stats" button to save
+  that breakdown as a `.png` (shareable image) or `.txt`.
+- **Export Field Journal** — saves every logged species plus your field
+  notes, grouped by family, to a `.txt` file - a shareable/backupable
+  record of your progress.
+
+The app opens on the Visual ID Gallery by default (not the book view),
+with a one-time welcome dialog for first-time users.
 
 ## Setup in the new workspace
 
@@ -181,25 +205,19 @@ python -m venv .venv
   caesius, Paris quadrifolia, Heracleum sosnowskyi, Campanula
   rapunculoides, Equisetum pratense, Vicia cracca, Ulmus glabra,
   Persicaria amphibia, Sonchus oleraceus (all newly added), plus
-  Nymphaea candida, Salix rosmarinifolia, Bryum caespiticium, Alopecurus
-  sp., and Cyperus fuscus (all replaced) - no action needed on any of
-  these anymore.
-- Species still missing a real-world reference photo on disk (links
-  verified, just need downloading and saving into `data/photos/`):
-  - Galium aparine (cleavers) → save as `galium-aparine_web.jpg`:
-    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Galium.aparine.jpg/330px-Galium.aparine.jpg
-    (screenshot-verified: whorled narrow leaves and the bristly round
-    burr fruits are the classic diagnostic features, matching the
-    texture's axillary fruit clusters)
-  - Glechoma hederacea (ground ivy) → save as
-    `glechoma-hederacea_web.jpg`:
-    https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Glechoma_hederacea_-_Keila.jpg/330px-Glechoma_hederacea_-_Keila.jpg
-    (screenshot-verified: rounded, scallop-edged leaves match the
-    kidney-weed texture well)
-  - Prunus padus (bird cherry) → save as `prunus-padus_web.jpg`:
-    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Prunus_padus_in_Donetsk_1.jpg/330px-Prunus_padus_in_Donetsk_1.jpg
-    (screenshot-verified: drip-tip and serrate margin match the
-    ovoid-leaves texture; bonus, photographed in Donetsk, Ukraine)
+  Nymphaea candida, Salix rosmarinifolia, Bryum caespiticium, Galium
+  aparine, and Glechoma hederacea (all replaced) - no action needed on
+  any of these anymore.
+- A later integrity check (data/plants.json references vs. what's
+  actually on disk) found that Alopecurus sp. and Cyperus fuscus's web
+  photos, despite the note above, were missing from `data/photos/` -
+  likely lost in an OneDrive sync gap at some point. Both re-sourced from
+  Wikimedia Commons (CC BY-SA) and re-saved as `alopecurus-sp_web.jpg`
+  and `cyperus-fuscus_web.jpg`. Prunus padus's web photo (previously
+  flagged as still needing a download) was fetched from the
+  already-verified Donetsk-photographed source and saved as
+  `prunus-padus_web.jpg`. All three confirmed present on disk now - if
+  this note is ever wrong again, trust the disk over the doc.
 - Checked whether Japanese/Boston ivy (*Parthenocissus tricuspidata*)
   might better match any texture currently filed as English ivy (Hedera
   helix) or as one of the Acer maples. No clear match found: the ivy

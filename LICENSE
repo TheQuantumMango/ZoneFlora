@@ -19,3 +19,27 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+NOTICE — scope of this license
+
+The MIT License above covers this project's original source code only
+(everything under `app/`, `main.py`, and the build/packaging scripts).
+It does NOT extend to:
+
+- Game texture images in `data/photos/` extracted from S.T.A.L.K.E.R. 2:
+  Heart of Chornobyl, which remain the property of GSC Game World. This
+  is an unofficial, non-commercial fan-made reference tool; it is not
+  affiliated with or endorsed by GSC Game World.
+- Real-world reference photos in `data/photos/` (the `*_web.*` files),
+  sourced from Wikimedia Commons and similar freely-licensed sources
+  where noted in `README.md` / `CHANGELOG.md`, and retaining whatever
+  license and attribution their original source specifies.
+- The plant identification data in `data/plants.json` describing the
+  above imagery, which is derivative of the above and shares its
+  restrictions.
+
+If you fork or redistribute this project, the code is yours to reuse
+under MIT; treat the bundled game assets and third-party photos as
+carrying their own separate rights.

@@ -1,4 +1,5 @@
 import random
+from datetime import datetime
 from itertools import groupby
 
 from PySide6.QtCore import Qt, QTimer
@@ -17,6 +18,8 @@ from PySide6.QtWidgets import (
     QCheckBox,
     QSplitter,
     QDialog,
+    QFileDialog,
+    QMessageBox,
 )
 
 from app import storage
@@ -26,8 +29,9 @@ from app.search_results import SearchResultsWidget
 from app.collection_view import CollectionView
 from app.identify_view import IdentifyView
 from app.family_common_names import family_display_name
+from app.stats import build_field_journal_text
 
-SEARCHABLE_FIELDS = ("common_name", "family", "genus", "species", "description")
+SEARCHABLE_FIELDS = ("common_name", "family", "genus", "species", "description", "note")
 SEARCH_DEBOUNCE_MS = 200
 # Page turns and seen/note changes each ask to persist progress.json, but a
 # fast page-flipping session or a quick run of seen-box toggles would
@@ -173,6 +177,16 @@ QCheckBox {
     font-size: 12px;
     padding: 6px 4px;
 }
+#statsHeader {
+    background-color: #22261f;
+    border: 1px solid #3a4a3a;
+    border-radius: 4px;
+    padding: 8px 12px;
+}
+#statsText {
+    color: #c9d9a9;
+    font-size: 12px;
+}
 #collectionTile {
     background-color: #22261f;
     border: 1px solid #3a4a3a;
@@ -311,6 +325,10 @@ class MainWindow(QMainWindow):
         self.anomalous_checkbox.toggled.connect(self._on_anomalous_toggled)
         left_layout.addWidget(self.anomalous_checkbox)
 
+        self.ornamental_checkbox = QCheckBox("Show only ornamental")
+        self.ornamental_checkbox.toggled.connect(self._on_ornamental_toggled)
+        left_layout.addWidget(self.ornamental_checkbox)
+
         self.collection_button = QPushButton("📖 Collection View")
         self.collection_button.clicked.connect(self._show_collection)
         left_layout.addWidget(self.collection_button)
@@ -323,6 +341,11 @@ class MainWindow(QMainWindow):
         self.random_button.setToolTip("Jump to a random species you haven't logged yet")
         self.random_button.clicked.connect(self._go_random_unseen)
         left_layout.addWidget(self.random_button)
+
+        self.export_button = QPushButton("📤 Export Field Journal")
+        self.export_button.setToolTip("Save your logged species and field notes to a text file")
+        self.export_button.clicked.connect(self._export_field_journal)
+        left_layout.addWidget(self.export_button)
 
         self.tree = QTreeWidget()
         self.tree.setHeaderHidden(True)
@@ -431,7 +454,10 @@ class MainWindow(QMainWindow):
     def _on_anomalous_toggled(self, _checked: bool):
         self._apply_filters()
 
-    def _matching_plants(self, query: str, edible_only: bool, anomalous_only: bool):
+    def _on_ornamental_toggled(self, _checked: bool):
+        self._apply_filters()
+
+    def _matching_plants(self, query: str, edible_only: bool, anomalous_only: bool, ornamental_only: bool):
         query_lower = query.lower()
         matches = [
             p
@@ -439,11 +465,12 @@ class MainWindow(QMainWindow):
             if (not query or self._matches_query(p, query_lower))
             and (not edible_only or p.edible)
             and (not anomalous_only or p.anomalous)
+            and (not ornamental_only or p.ornamental)
         ]
         matches.sort(key=lambda p: p.sort_key)
         return matches
 
-    def _filter_label(self, query: str, edible_only: bool, anomalous_only: bool) -> str:
+    def _filter_label(self, query: str, edible_only: bool, anomalous_only: bool, ornamental_only: bool) -> str:
         parts = []
         if query:
             parts.append(f'"{query}"')
@@ -451,6 +478,8 @@ class MainWindow(QMainWindow):
             parts.append("foodstuffs")
         if anomalous_only:
             parts.append("anomalous specimens")
+        if ornamental_only:
+            parts.append("ornamental specimens")
         return " + ".join(parts) if parts else "everything"
 
     def _apply_filters(self):
@@ -458,7 +487,8 @@ class MainWindow(QMainWindow):
         query = self.search_box.text().strip()
         edible_only = self.edible_checkbox.isChecked()
         anomalous_only = self.anomalous_checkbox.isChecked()
-        matches = self._matching_plants(query, edible_only, anomalous_only)
+        ornamental_only = self.ornamental_checkbox.isChecked()
+        matches = self._matching_plants(query, edible_only, anomalous_only, ornamental_only)
 
         current = self.right_stack.currentIndex()
         if current == 2:
@@ -468,11 +498,11 @@ class MainWindow(QMainWindow):
             self.identify_view.rebuild(matches)
             return
 
-        if not query and not edible_only and not anomalous_only:
+        if not query and not edible_only and not anomalous_only and not ornamental_only:
             self.right_stack.setCurrentIndex(0)
             return
 
-        label = self._filter_label(query, edible_only, anomalous_only)
+        label = self._filter_label(query, edible_only, anomalous_only, ornamental_only)
         self.search_results.show_results(label, matches)
         self.right_stack.setCurrentIndex(1)
 
@@ -499,6 +529,20 @@ class MainWindow(QMainWindow):
             if has_unseen
             else "Every species has been logged!"
         )
+
+    def _export_field_journal(self):
+        path, _ = QFileDialog.getSaveFileName(
+            self, "Export Field Journal", "field_journal.txt", "Text File (*.txt)"
+        )
+        if not path:
+            return
+        if not path.lower().endswith(".txt"):
+            path += ".txt"
+
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(build_field_journal_text(self.plants))
+
+        QMessageBox.information(self, "Export complete", f"Field journal saved to:\n{path}")
 
     def _matches_query(self, plant, query_lower: str) -> bool:
         if query_lower in plant.scientific_name.lower():
