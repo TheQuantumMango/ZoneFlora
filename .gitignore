@@ -12,3 +12,8 @@ dist/
 
 # OneDrive sync-conflict artifacts (transient, safe to ignore/delete)
 data/photos/.*
+
+# Local-only archive of the original dev/transfer-oriented README, kept
+# for reference before README.md was rewritten for public consumption -
+# never meant to be published.
+README.dev-archive.md
