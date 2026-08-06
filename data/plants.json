@@ -1,0 +1,2503 @@
+[
+  {
+    "family": "Adoxaceae",
+    "genus": "Viburnum",
+    "species": "opulus",
+    "common_name": "Guelder rose",
+    "description": "A shrub with maple-like lobed leaves, flat clusters of white flowers, and bright red translucent berries, common in hedgerows and damp woodland edges.",
+    "photo_filenames": [
+      "viburnum-opulus_01.webp",
+      "viburnum-opulus_02.webp",
+      "viburnum-opulus_03.webp",
+      "viburnum-opulus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Amaranthaceae",
+    "genus": "Amaranthus",
+    "species": "retroflexus",
+    "common_name": "Redroot pigweed",
+    "description": "A coarse, upright weed with rough oval leaves and a bristly flower spike, common on disturbed and cultivated ground.",
+    "photo_filenames": [
+      "amaranthus-retroflexus_01.webp",
+      "amaranthus-retroflexus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Amaranthaceae",
+    "genus": "Chenopodium",
+    "species": "album",
+    "common_name": "Lamb's quarters",
+    "description": "A mealy-leaved annual weed with a whitish coating on new growth, common on cultivated and disturbed ground.",
+    "photo_filenames": [
+      "chenopodium-album_01.webp",
+      "chenopodium-album_02.webp",
+      "chenopodium-album_03.webp",
+      "chenopodium-album_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Amaryllidaceae",
+    "genus": "Allium",
+    "species": "cepa",
+    "common_name": "Onion",
+    "description": "A cultivated bulb allium (Foodstuffs) sometimes found gone feral in old kitchen gardens near abandoned settlements.",
+    "photo_filenames": [
+      "allium-cepa_01.webp",
+      "allium-cepa_02.webp",
+      "allium-cepa_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Amaryllidaceae",
+    "genus": "Allium",
+    "species": "sativum",
+    "common_name": "Garlic",
+    "description": "A cultivated bulb allium (Foodstuffs) occasionally found persisting in the remains of old garden plots.",
+    "photo_filenames": [
+      "allium-sativum_01.webp",
+      "allium-sativum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Anomalifloraceae",
+    "genus": "Zonanthus",
+    "species": "occultodora",
+    "common_name": "Weird Flower",
+    "description": "A small forb bearing solitary, vividly blue flowers, known from a single population found growing at the heart of the Lesser Zone's Poppy Field anomaly and nowhere else. Its taxonomic placement is provisional - the family name used here is a working designation pending proper description, as nothing in its floral structure corresponds cleanly to any recognized lineage. In overall form it's a dead ringer for the Himalayan blue poppy (Meconopsis betonicifolia): the same crinkled, papery, poppy-type petals in the same vivid blue. The resemblance looks skin-deep rather than diagnostic, though - Meconopsis is a real high-altitude Asian genus with a golden-stamened center, while this flower's center runs dark rather than gold, and there's no plausible route from Himalayan biogeography to a Ukrainian anomaly field. Filed as a striking visual coincidence, not a taxonomic lead. Of greatest interest to stalkers is the volatile compound released by pressed or worn specimens, which appears to mask human scent from nearby fauna for a period of several minutes following rest; the chemistry responsible has not been characterized, and as of recent field seasons the effect has been reported as unreliable or altogether absent, for reasons equally unclear. No specimen has been successfully cultivated outside the anomaly, and given the difficulty of safely reaching the population - deep within a field otherwise fatal to linger in - herbarium material remains essentially nonexistent. See also: Papaver rhoeas var. somniferoides (anomalous corn poppy), the anomaly's dominant, and considerably more dangerous, flora.",
+    "photo_filenames": [
+      "weird-flower.webp",
+      "zonanthus-occultodora_web.jpg"
+    ],
+    "anomalous": true,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Apiaceae",
+    "genus": "Aegopodium",
+    "species": "podagraria",
+    "common_name": "Ground elder",
+    "description": "A shade-tolerant, fast-spreading perennial with compound leaves and umbels of tiny white flowers, common in abandoned gardens.",
+    "photo_filenames": [
+      "aegopodium-podagraria_01.webp",
+      "aegopodium-podagraria_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Apiaceae",
+    "genus": "Anthriscus",
+    "species": "sylvestris",
+    "common_name": "Wild chervil",
+    "description": "A tall, feathery-leaved umbellifer with flat white flower clusters, common along roadsides and forest edges in early summer.",
+    "photo_filenames": [
+      "anthriscus-sylvestris_01.webp",
+      "anthriscus-sylvestris_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Apiaceae",
+    "genus": "Daucus",
+    "species": "carota",
+    "common_name": "Queen Anne's lace",
+    "description": "A finely divided biennial with flat white flower umbels, often with a single dark floret at the center, common in meadows. Also appears in the multi-specimen composite sheet filed under Valerianella locusta (valerianella-locusta_01.png) - textures #5 and #6 from top left in that composite image are this species.",
+    "photo_filenames": [
+      "daucus-carota_01.webp",
+      "daucus-carota_02.webp",
+      "daucus-carota_03.webp",
+      "daucus-carota_web.jpg",
+      "valerianella-locusta_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Apiaceae",
+    "genus": "Daucus",
+    "species": "carota subsp. sativus",
+    "common_name": "Carrot",
+    "description": "The cultivated root-vegetable form of wild carrot (Foodstuffs), occasionally found in abandoned garden beds.",
+    "photo_filenames": [
+      "daucus-carota-subsp-sativus_01.webp",
+      "daucus-carota-subsp-sativus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Apiaceae",
+    "genus": "Heracleum",
+    "species": "sosnowskyi",
+    "common_name": "Sosnowsky's hogweed",
+    "description": "A massive umbellifer with huge deeply lobed leaves and enormous white flower umbels. Sap can cause severe skin burns in sunlight - handle with care. Reclassified from the visually near-identical Heracleum mantegazzianum (giant hogweed, more a Western European invasive story) to Heracleum sosnowskyi, the dominant invasive giant hogweed across Ukraine and Russia and the species actually confirmed in the expanded local iNaturalist extent (H. mantegazzianum wasn't found there at all).",
+    "photo_filenames": [
+      "heracleum-mantegazzianum_01.webp",
+      "heracleum-mantegazzianum_02.webp",
+      "heracleum-mantegazzianum_03.webp",
+      "heracleum-sosnowskyi_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Apiaceae",
+    "genus": "Levisticum",
+    "species": "officinale",
+    "common_name": "Lovage",
+    "description": "A tall culinary herb with celery-like leaves and yellow flower umbels, occasionally found persisting near old gardens.",
+    "photo_filenames": [
+      "levisticum-officinale_01.webp",
+      "levisticum-officinale_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Apiaceae",
+    "genus": "Anthriscus",
+    "species": "cerefolium",
+    "common_name": "Chervil",
+    "description": "A slender annual herb with lacy, moderately dissected pinnate leaflets (toothed and individually distinguishable, not the near-thread-fine filiform segments of fennel) and small white flower umbels, occasionally found near old garden plots. Previously catalogued as Pimpinella anisum (anise), but the source texture (pimpinella-anisum_01.png) doesn't show anise's characteristic heterophylly - rounded, coarsely-toothed basal leaves paired with finely cut upper leaves - only the evenly bipinnate, lacy leaflet pattern typical of chervil throughout. Relabeled to Anthriscus cerefolium (garden chervil, distinct from the wild chervil, Anthriscus sylvestris, already catalogued separately) accordingly.",
+    "photo_filenames": [
+      "pimpinella-anisum_01.webp",
+      "anthriscus-cerefolium_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Araliaceae",
+    "genus": "Hedera",
+    "species": "helix",
+    "common_name": "English ivy",
+    "description": "An evergreen climbing vine with glossy lobed leaves, common on tree trunks and the walls of abandoned buildings.",
+    "photo_filenames": [
+      "hedera-helix_01.webp",
+      "hedera-helix_02.webp",
+      "hedera-helix_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asparagaceae",
+    "genus": "Polygonatum",
+    "species": "odoratum",
+    "common_name": "Angular Solomon's seal",
+    "description": "A shade-tolerant perennial with arching stems, paired leaves, and small dangling white flowers, found in woodland.",
+    "photo_filenames": [
+      "polygonatum-odoratum_01.webp",
+      "polygonatum-odoratum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Achillea",
+    "species": "millefolium",
+    "common_name": "Common Yarrow",
+    "description": "A feathery-leaved perennial with flat clusters of small white flowers, common along the Zone's overgrown roadsides and clearings. Note: the source texture for this entry (achillea-millefolium_01.png) also shows Hypericum perforatum (St. John's wort) growing alongside it, in the center of the image - see that entry for the same image with the other plant identified. Merged with a separate \"Achillea borealis\" entry that originally held three of this bundle's images (achillea-borealis_03/04/05.png plus a web photo): Achillea borealis is a boreal/arctic species (North America, NE Asia) with no business in a Ukraine-set catalog, iNaturalist shows only A. millefolium locally, and its foliage is visually indistinguishable from common yarrow anyway - so those images now live here instead of under a geographically implausible second species.",
+    "photo_filenames": [
+      "achillea-millefolium_01.webp",
+      "achillea-millefolium_web.jpg",
+      "achillea-borealis_03.webp",
+      "achillea-borealis_04.webp",
+      "achillea-borealis_05.webp",
+      "achillea-borealis_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Ambrosia",
+    "species": "artemisiifolia",
+    "common_name": "Common ragweed",
+    "description": "A finely divided, fern-like weed producing large amounts of wind-borne pollen, common on waste ground.",
+    "photo_filenames": [
+      "ambrosia-artemisiifolia_01.webp",
+      "ambrosia-artemisiifolia_02.webp",
+      "ambrosia-artemisiifolia_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Arctium",
+    "species": "tomentosum",
+    "common_name": "Woolly burdock",
+    "description": "A coarse biennial with large heart-shaped leaves and cobwebby, woolly flower burs, common on disturbed and waste ground.",
+    "photo_filenames": [
+      "arctium-tomentosum_01.webp",
+      "arctium-tomentosum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Artemisia",
+    "species": "vulgaris",
+    "common_name": "Common mugwort",
+    "description": "An aromatic, deeply lobed perennial with dark green leaves and silvery undersides, common along paths and waste ground.",
+    "photo_filenames": [
+      "artemisia-vulgaris_01.webp",
+      "artemisia-vulgaris_02.webp",
+      "artemisia-vulgaris_03.webp",
+      "artemisia-vulgaris_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Cichorium",
+    "species": "intybus",
+    "common_name": "Common chicory",
+    "description": "A wiry-stemmed perennial with sky-blue, dandelion-like flowers, common along roadsides and field margins.",
+    "photo_filenames": [
+      "cichorium-intybus_01.webp",
+      "cichorium-intybus_02.webp",
+      "cichorium-intybus_03.webp",
+      "cichorium-intybus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Cirsium",
+    "species": "vulgare",
+    "common_name": "Spear thistle",
+    "description": "A tall, spiny biennial thistle with purple flower heads, common on disturbed and waste ground.",
+    "photo_filenames": [
+      "cirsium-vulgare_01.webp",
+      "cirsium-vulgare_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Erigeron",
+    "species": "canadensis",
+    "common_name": "Canadian fleabane",
+    "description": "A tall, weedy annual with narrow leaves and a spray of small composite flower heads, common on disturbed ground. The similar Erigeron annuus is also noted as common in the source material and may account for some of these textures. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "erigeron-canadensis_01.webp",
+      "erigeron-canadensis_02.webp",
+      "erigeron-canadensis_03.webp",
+      "erigeron-canadensis_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Helianthus",
+    "species": "annuus",
+    "common_name": "Common sunflower",
+    "description": "A tall annual with a single large flower head of yellow ray florets around a dark disc, grown for its edible seeds; sometimes found persisting near old garden plots and farmland.",
+    "photo_filenames": [
+      "helianthus-annuus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Helichrysum",
+    "species": "arenarium",
+    "common_name": "Immortelle",
+    "description": "A woolly-leaved perennial with clusters of small, papery yellow flower heads that keep their color when dried, found on dry sandy ground.",
+    "photo_filenames": [
+      "helichrysum-arenarium_01.webp",
+      "helichrysum-arenarium_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Lactuca",
+    "species": "serriola",
+    "common_name": "Prickly lettuce",
+    "description": "A tall, spiny-leaved weed with milky sap and small pale yellow flower heads, common on disturbed ground.",
+    "photo_filenames": [
+      "lactuca-serriola_01.webp",
+      "lactuca-serriola_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Matricaria",
+    "species": "chamomilla",
+    "common_name": "German chamomile",
+    "description": "A finely feathery-leaved annual with small daisy-like flowers and a distinctive sweet scent, common on disturbed ground.",
+    "photo_filenames": [
+      "matricaria-chamomilla_01.webp",
+      "matricaria-chamomilla_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Senecio",
+    "species": "jacobaea",
+    "common_name": "Common ragwort",
+    "description": "A tall biennial with ragged, deeply divided leaves and flat-topped clusters of small yellow daisy flowers, common on waste ground and pasture.",
+    "photo_filenames": [
+      "senecio-jacobaea_01.webp",
+      "senecio-jacobaea_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Solidago",
+    "species": "sp.",
+    "common_name": "Goldenrod",
+    "description": "An upright perennial with tall plumes of small bright yellow flowers, common on waste ground and field margins in late summer; only identified to genus level.",
+    "photo_filenames": [
+      "solidago-sp_01.webp",
+      "solidago-sp_02.webp",
+      "solidago-sp_03.webp",
+      "solidago-sp_04.webp",
+      "solidago-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Sonchus",
+    "species": "oleraceus",
+    "common_name": "Common sow-thistle",
+    "description": "A weedy annual with dandelion-like yellow flowers and clasping, spiny-toothed leaves, common on disturbed and waste ground. Reclassified from Sonchus arvensis var. maritimus - a coastal/saline-adapted variety that makes little ecological sense at an inland site like the CNPP - to the plain, ubiquitous Sonchus oleraceus, which is confirmed in the expanded local iNaturalist extent. The texture's spiny pinnatifid leaves are consistent with either species; the swap is driven mainly by habitat plausibility.",
+    "photo_filenames": [
+      "sonchus-arvensis-var-maritimus_01.webp",
+      "sonchus-oleraceus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Symphyotrichum",
+    "species": "sp.",
+    "common_name": "Aster",
+    "description": "A late-season perennial with small daisy-like flowers in shades of purple to white, common along field edges; only identified to genus level (genus name corrected to the modern spelling, Symphyotrichum).",
+    "photo_filenames": [
+      "symphyotrichum-sp_01.webp",
+      "symphyotrichum-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Tanacetum",
+    "species": "vulgare",
+    "common_name": "Tansy",
+    "description": "An aromatic perennial with finely divided fern-like leaves and flat clusters of small button-like yellow flowers, common along roadsides. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "tanacetum-vulgare_01.webp",
+      "tanacetum-vulgare_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Taraxacum",
+    "species": "officinale",
+    "common_name": "Common dandelion",
+    "description": "A familiar rosette-forming perennial with jagged leaves, bright yellow flowers, and windborne seed puffs, common everywhere in disturbed ground.",
+    "photo_filenames": [
+      "taraxacum-officinale_01.webp",
+      "taraxacum-officinale_02.webp",
+      "taraxacum-officinale_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Tussilago",
+    "species": "farfara",
+    "common_name": "Coltsfoot",
+    "description": "A low perennial that sends up yellow dandelion-like flowers before its broad, hoof-shaped leaves appear, common on disturbed clay ground. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "tussilago-farfara_01.webp",
+      "tussilago-farfara_02.webp",
+      "tussilago-farfara_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Asteraceae",
+    "genus": "Xanthium",
+    "species": "orientale",
+    "common_name": "Cocklebur",
+    "description": "A coarse annual weed with rough heart-shaped leaves and spiny, clinging seed burs, common on disturbed and waste ground.",
+    "photo_filenames": [
+      "xanthium-orientale_01.webp",
+      "xanthium-orientale_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Betulaceae",
+    "genus": "Betula",
+    "species": "pendula",
+    "common_name": "Silver Birch",
+    "description": "A slender tree with distinctive white, peeling bark, widespread throughout the abandoned settlements and forests of the Zone. Found growing near CNPP (2026); also lines the walkways at SIRCAA.",
+    "photo_filenames": [
+      "betula-pendula_01.webp",
+      "betula-pendula_02.webp",
+      "betula-pendula_03.webp",
+      "betula-pendula_04.webp",
+      "betula-pendula_05.webp",
+      "betula-pendula_06.webp",
+      "betula-pendula_07.webp",
+      "betula-pendula_08.webp",
+      "betula-pendula_09.webp",
+      "betula-pendula_10.webp",
+      "betula-pendula_11.webp",
+      "betula-pendula_12.webp",
+      "betula-pendula_13.webp",
+      "betula-pendula_14.webp",
+      "betula-pendula_15.webp",
+      "betula-pendula_16.webp",
+      "betula-pendula_17.webp",
+      "betula-pendula_18.webp",
+      "betula-pendula_19.webp",
+      "betula-pendula_20.webp",
+      "betula-pendula_21.webp",
+      "betula-pendula_22.webp",
+      "betula-pendula_23.webp",
+      "betula-pendula_24.webp",
+      "betula-pendula_25.webp",
+      "betula-pendula_26.webp",
+      "betula-pendula_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Betulaceae",
+    "genus": "Carpinus",
+    "species": "betulus",
+    "common_name": "European hornbeam",
+    "description": "A dense-crowned tree with ridged, muscular-looking grey bark and sharply toothed leaves, common in mixed deciduous forest.",
+    "photo_filenames": [
+      "carpinus-betulus_01.webp",
+      "carpinus-betulus_02.webp",
+      "carpinus-betulus_03.webp",
+      "carpinus-betulus_04.webp",
+      "carpinus-betulus_05.webp",
+      "carpinus-betulus_06.webp",
+      "carpinus-betulus_07.webp",
+      "carpinus-betulus_08.webp",
+      "carpinus-betulus_09.webp",
+      "carpinus-betulus_10.webp",
+      "carpinus-betulus_11.webp",
+      "carpinus-betulus_12.webp",
+      "carpinus-betulus_13.webp",
+      "carpinus-betulus_14.webp",
+      "carpinus-betulus_15.webp",
+      "carpinus-betulus_16.webp",
+      "carpinus-betulus_17.webp",
+      "carpinus-betulus_18.webp",
+      "carpinus-betulus_19.webp",
+      "carpinus-betulus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Betulaceae",
+    "genus": "Corylus",
+    "species": "avellana",
+    "common_name": "Common hazel",
+    "description": "A multi-stemmed shrub with rounded, toothed leaves and edible nuts, common in forest understory and hedgerows.",
+    "photo_filenames": [
+      "corylus-avellana_01.webp",
+      "corylus-avellana_02.webp",
+      "corylus-avellana_03.webp",
+      "corylus-avellana_04.webp",
+      "corylus-avellana_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Bignoniaceae",
+    "genus": "Campsis",
+    "species": "radicans",
+    "common_name": "Trumpet creeper",
+    "description": "A vigorous woody vine with compound leaves and large trumpet-shaped orange-red flowers, climbing over structures and trees. Native to North America; likely an ornamental planting gone feral rather than native Zone flora.",
+    "photo_filenames": [
+      "campsis-radicans_01.webp",
+      "campsis-radicans_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Brassicaceae",
+    "genus": "Amoracia",
+    "species": "rusticana",
+    "common_name": "Horseradish",
+    "description": "A coarse perennial with large basal leaves and a stout root, persisting near old homesteads.",
+    "photo_filenames": [
+      "amoracia-rusticana_01.webp",
+      "amoracia-rusticana_02.webp",
+      "amoracia-rusticana_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Brassicaceae",
+    "genus": "Brassica",
+    "species": "rapa",
+    "common_name": "Cabbage",
+    "description": "A cultivated brassica (Foodstuffs) occasionally found gone to seed in old garden plots.",
+    "photo_filenames": [
+      "brassica-rapa_01.webp",
+      "brassica-rapa_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Campanulaceae",
+    "genus": "Campanula",
+    "species": "rapunculoides",
+    "common_name": "Creeping bellflower",
+    "description": "A weedy perennial with broad, coarsely-hairy heart-shaped basal leaves and nodding, bell-shaped blue-violet flowers along an upright stem, found in open grassy or rocky ground and disturbed edges. Reclassified from Campanula tatrae, a narrow endemic of the Tatra Mountains (Poland/Slovakia) with no plausible presence near the CNPP - almost certainly a misidentification given the range. Campanula rapunculoides is the most common and widespread of the Campanula species confirmed in the expanded local iNaturalist extent (also present: C. patula, C. rotundifolia, C. persicifolia), and its broad hairy basal leaves are a reasonable match for the texture, though not a certain one - flagging in case a better match among the other three is found later.",
+    "photo_filenames": [
+      "campanula-tatrae_01.webp",
+      "campanula-rapunculoides_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Cannabaceae",
+    "genus": "Humulus",
+    "species": "lupulus",
+    "common_name": "Wild hops",
+    "description": "A vigorous climbing vine with lobed leaves and papery cone-like female flowers, found scrambling over fences and trees. A second texture, previously kept as a separate \"Unidentified shrub (hop-like)\" entry pending confirmation, has been merged in here. Dropped an incorrect \"var. lupuloides\" tag - that variety is specifically North American (eastern US/Canada); European wild hop is the nominate var. lupulus.",
+    "photo_filenames": [
+      "humulus-lupulus-var-lupuloides_01.webp",
+      "unidentified-hop-bush_01.webp",
+      "humulus-lupulus-var-lupuloides_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Caprifoliaceae",
+    "genus": "Valerianella",
+    "species": "locusta",
+    "common_name": "Common cornsalad",
+    "description": "A low winter annual with soft, spoon-shaped leaves in a rosette, found in cultivated and disturbed ground. Genus corrected from the source folder's \"Valeria\" to the proper Valerianella. This texture (valerianella-locusta_01.png) is a shared multi-specimen composite sheet - cornsalad appears twice, as the first and second fragments from the top left (two individual rosettes). The same sheet also shows Thymus serpyllum (top right) and Daucus carota (positions #5 and #6 from top left) - see those entries for the same image with the other plants identified.",
+    "photo_filenames": [
+      "valerianella-locusta_01.webp",
+      "valerianella-locusta_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Celastraceae",
+    "genus": "Euonymus",
+    "species": "europaeus",
+    "common_name": "Spindle",
+    "description": "A shrub or small tree noted for its distinctive pink four-lobed fruit capsules that split to reveal orange seeds, found in hedgerows and forest edges. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "euonymus-europaeus_01.webp",
+      "euonymus-europaeus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Convolvulaceae",
+    "genus": "Convolvulus",
+    "species": "arvensis",
+    "common_name": "Field bindweed",
+    "description": "A trailing, twining vine with arrow-shaped leaves and funnel-shaped pink-white flowers, common in fields and waste ground.",
+    "photo_filenames": [
+      "convolvulus-arvensis_01.webp",
+      "convolvulus-arvensis_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Lamiaceae",
+    "genus": "Glechoma",
+    "species": "hederacea",
+    "common_name": "Ground ivy",
+    "description": "A low, mat-forming creeper with small kidney-shaped, scallop-edged leaves, found in damp shaded ground. Note: originally catalogued as Dichondra repens (kidney weed), but that species is native to Australia/New Zealand and cannot survive frost - implausible for this climate. Confirmed present in the expanded local iNaturalist extent as Glechoma hederacea (ground ivy), whose rounded, crenate-margined leaves are a strong match for the texture.",
+    "photo_filenames": [
+      "dichondra-repens_01.webp",
+      "glechoma-hederacea_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Cucurbitaceae",
+    "genus": "Cucumis",
+    "species": "sativus",
+    "common_name": "Cucumber",
+    "description": "A cultivated vining cucurbit (Foodstuffs), occasionally found in overgrown garden plots.",
+    "photo_filenames": [
+      "cucumis-sativus_01.webp",
+      "cucumis-sativus_02.webp",
+      "cucumis-sativus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Cucurbitaceae",
+    "genus": "Cucurbita",
+    "species": "pepo",
+    "common_name": "Summer squash",
+    "description": "A cultivated squash (Foodstuffs) with broad lobed leaves, occasionally found gone feral around old homesteads.",
+    "photo_filenames": [
+      "cucurbita-pepo_01.webp",
+      "cucurbita-pepo_web.webp"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Cupressaceae",
+    "genus": "Thuja",
+    "species": "occidentalis",
+    "common_name": "American arborvitae",
+    "description": "A dense, scale-leaved evergreen conifer, most likely encountered as an old ornamental planting around homesteads rather than truly wild - it's native to North America, not Ukraine. Labeled \"cypress\" in the game files; found as landscaping plantings at SIRCAA. While bloodsuckers and controllers work the treeline a few hundred meters out, this one's entire life ambition is staying a tidy cone shape.",
+    "photo_filenames": [
+      "thuja-occidentalis_01.webp",
+      "thuja-occidentalis_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": true
+  },
+  {
+    "family": "Cyperaceae",
+    "genus": "Cyperus",
+    "species": "fuscus",
+    "common_name": "Brown flatsedge",
+    "description": "A grass-like sedge with triangular stems and umbellate clusters of dark reddish-brown spikelets, found in damp disturbed ground. Reclassified from Cyperus rotundus (purple nutsedge) - that species' native range only extends as far north as France/Austria and it's not particularly cold-hardy, making it a poor fit for Ukraine's more continental climate. The texture's umbellate clusters of dark reddish-brown spikelets are a good match for the genus generally and specifically for Cyperus fuscus, a genuinely cold-hardy Eurasian wetland sedge.",
+    "photo_filenames": [
+      "cyperus-rotundus_01.webp",
+      "cyperus-fuscus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Dennstaedtiaceae",
+    "genus": "Pteridium",
+    "species": "aquilinum",
+    "common_name": "Bracken fern",
+    "description": "A large, coarse fern with triangular, deeply divided fronds, forming dense stands in open woodland and clearings.",
+    "photo_filenames": [
+      "pteridium-aquilinum_01.webp",
+      "pteridium-aquilinum_02.webp",
+      "pteridium-aquilinum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Elaeagnaceae",
+    "genus": "Elaeagnus",
+    "species": "angustifolia",
+    "common_name": "Russian olive",
+    "description": "A silvery-leaved shrub or small tree with fragrant flowers and olive-like fruit, tolerant of poor soils.",
+    "photo_filenames": [
+      "elaeagnus-angustifolia_01.webp",
+      "elaeagnus-angustifolia_02.webp",
+      "elaeagnus-angustifolia_03.webp",
+      "elaeagnus-angustifolia_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Equisetaceae",
+    "genus": "Equisetum",
+    "species": "arvense",
+    "common_name": "Field horsetail",
+    "description": "A primitive, jointed-stem plant with whorled branchlets, common in damp disturbed ground.",
+    "photo_filenames": [
+      "equisetum-arvense_01.webp",
+      "equisetum-arvense_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Equisetaceae",
+    "genus": "Equisetum",
+    "species": "pratense",
+    "common_name": "Shade horsetail",
+    "description": "A slender horsetail with fine, spreading whorled branches, found in damp shaded ground and streambanks. Reclassified from Equisetum laevigatum, which is a North American species with no natural range in Ukraine - almost certainly a misidentification. Equisetum pratense is confirmed in the expanded local iNaturalist extent (alongside the already-catalogued E. arvense) and is a genuine Eurasian species.",
+    "photo_filenames": [
+      "equisetum-laevigatum_01.webp",
+      "equisetum-pratense_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Ericaceae",
+    "genus": "Arctostaphylos",
+    "species": "uva-ursi",
+    "common_name": "Bearberry",
+    "description": "A low, mat-forming evergreen shrub with small leathery leaves and red berries, found on sandy or rocky ground.",
+    "photo_filenames": [
+      "arctostaphylos-uva-ursi_01.webp",
+      "arctostaphylos-uva-ursi_02.webp",
+      "arctostaphylos-uva-ursi_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Ericaceae",
+    "genus": "Chimaphila",
+    "species": "umbellata",
+    "common_name": "Pipsissewa",
+    "description": "A low evergreen woodland subshrub with glossy toothed leaves in whorls, found in dry coniferous forest.",
+    "photo_filenames": [
+      "chimaphila-umbellata_01.webp",
+      "chimaphila-umbellata_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Ericaceae",
+    "genus": "Vaccinium",
+    "species": "myrtillus",
+    "common_name": "Bilberry",
+    "description": "A low deciduous shrub with small oval leaves and dark blue berries, found in coniferous forest understory.",
+    "photo_filenames": [
+      "vaccinium-myrtillus_01.webp",
+      "vaccinium-myrtillus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Lamiaceae",
+    "genus": "Clinopodium",
+    "species": "brownei",
+    "common_name": "Browne's savory",
+    "description": "A low, small-leaved mint-family plant; the source texture (clinopodium-brownei_01.png) shows a grid of young sprigs with simple, paired oval leaves on thin stems, consistent with this genus. Briefly relabeled to Euphorbia amygdaloides (wood spurge) on the theory that the source folder's parenthetical note (\"sputum-woodice\") was a garbled \"spurge-woodice,\" but on closer comparison the actual texture doesn't match wood spurge at all - it lacks spurge's rosetted leaves and distinctive cup-shaped yellow-green cyathia entirely. Reverted back to Clinopodium brownei, which the image genuinely does support. Clinopodium brownei is native to the Americas, which remains geographically odd for a Ukraine-set catalog and is unexplained, but the image itself backs this identification over the alternative. No European Clinopodium species turned up in the local iNaturalist extent to swap to with confidence - Prunella vulgaris (self-heal, also Lamiaceae) is a geographically-confirmed local candidate with a similar opposite-oval-leaf sprig habit, but the texture shows no flowers to confirm against its distinctive purple flower spikes, so left as a flagged possibility rather than a change. No web reference photo yet.",
+    "photo_filenames": [
+      "clinopodium-brownei_01.webp",
+      "clinopodium-brownei_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fabaceae",
+    "genus": "Astragalus",
+    "species": "sp.",
+    "common_name": "Milk vetch",
+    "description": "A low legume with compound leaflets and small pea-like flowers; only identified to genus level from the available texture.",
+    "photo_filenames": [
+      "astragalus-sp_01.webp",
+      "astragalus-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fabaceae",
+    "genus": "Robinia",
+    "species": "pseudoacacia",
+    "common_name": "Black locust",
+    "description": "A thorny, fast-growing tree with fragrant white flower clusters, often found reclaiming the edges of abandoned villages. Note: the source folder's common name (\"Honey locust\") actually refers to a different tree, Gleditsia triacanthos - corrected to Black locust here, the standard common name for Robinia pseudoacacia. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "robinia-pseudoacacia_01.webp",
+      "robinia-pseudoacacia_02.webp",
+      "robinia-pseudoacacia_03.webp",
+      "robinia-pseudoacacia_04.webp",
+      "robinia-pseudoacacia_05.webp",
+      "robinia-pseudoacacia_06.webp",
+      "robinia-pseudoacacia_07.webp",
+      "robinia-pseudoacacia_08.webp",
+      "robinia-pseudoacacia_09.webp",
+      "robinia-pseudoacacia_10.webp",
+      "robinia-pseudoacacia_11.webp",
+      "robinia-pseudoacacia_12.webp",
+      "robinia-pseudoacacia_13.webp",
+      "robinia-pseudoacacia_14.webp",
+      "robinia-pseudoacacia_15.webp",
+      "robinia-pseudoacacia_16.webp",
+      "robinia-pseudoacacia_17.webp",
+      "robinia-pseudoacacia_18.webp",
+      "robinia-pseudoacacia_19.webp",
+      "robinia-pseudoacacia_20.webp",
+      "robinia-pseudoacacia_21.webp",
+      "robinia-pseudoacacia_22.webp",
+      "robinia-pseudoacacia_23.webp",
+      "robinia-pseudoacacia_24.webp",
+      "robinia-pseudoacacia_25.webp",
+      "robinia-pseudoacacia_26.webp",
+      "robinia-pseudoacacia_27.webp",
+      "robinia-pseudoacacia_28.webp",
+      "robinia-pseudoacacia_29.webp",
+      "robinia-pseudoacacia_30.webp",
+      "robinia-pseudoacacia_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fabaceae",
+    "genus": "Trifolium",
+    "species": "pratense",
+    "common_name": "Red clover",
+    "description": "A low legume with three-part leaflets and round pink-purple flower heads, common in meadows and pasture.",
+    "photo_filenames": [
+      "trifolium-pratense_01.webp",
+      "trifolium-pratense_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fabaceae",
+    "genus": "Trifolium",
+    "species": "repens",
+    "common_name": "White clover",
+    "description": "A creeping legume with three-part leaflets and round white flower heads, common in mowed and grazed ground.",
+    "photo_filenames": [
+      "trifolium-repens_01.webp",
+      "trifolium-repens_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fabaceae",
+    "genus": "Vicia",
+    "species": "cracca",
+    "common_name": "Tufted vetch",
+    "description": "A scrambling legume with numerous small oval leaflets in opposite pairs along the stem and small purple flowers, found on dry open ground. Reclassified from Vicia incana (woolly vetch): the texture's leaflets look plain green rather than grey-downy/hoary (which \"incana\" specifically describes), and incana wasn't found in the expanded local iNaturalist extent, while Vicia cracca - a very common, small-leafleted vetch across Ukraine - was. Occupies the right side of vicia-incana_01.png; the orange-flowered plant on the left side of that same image is a separate, unrelated species - see the Unidentified aster-like flower entry.",
+    "photo_filenames": [
+      "vicia-incana_01.webp",
+      "vicia-cracca_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "aster-like flower",
+    "common_name": "Unidentified aster-like flower (Asteraceae)",
+    "description": "An orange/yellow daisy-type composite flower with simple lance-shaped alternating leaves, occupying the left side of vicia-incana_01.png (the woolly vetch dominates the right side of the same texture). Doesn't match the existing Symphyotrichum sp. entry's dried, button-headed specimens, so filed separately pending a firmer ID. Candidate genera Pulicaria, Inula, and Buphthalmum were considered and ruled out - all have noticeably more disc florets packed into the center than what this texture shows. Left as unidentified pending a better match.",
+    "photo_filenames": [
+      "vicia-incana_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fagaceae",
+    "genus": "Castanea",
+    "species": "sativa",
+    "common_name": "Sweet chestnut",
+    "description": "A large tree with long, sharply toothed leaves and spiny fruit husks, found in old forest stands and former orchards.",
+    "photo_filenames": [
+      "castanea-sativa_01.webp",
+      "castanea-sativa_02.webp",
+      "castanea-sativa_03.webp",
+      "castanea-sativa_04.webp",
+      "castanea-sativa_05.webp",
+      "castanea-sativa_06.webp",
+      "castanea-sativa_07.webp",
+      "castanea-sativa_08.webp",
+      "castanea-sativa_09.webp",
+      "castanea-sativa_10.webp",
+      "castanea-sativa_11.webp",
+      "castanea-sativa_12.webp",
+      "castanea-sativa_13.webp",
+      "castanea-sativa_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fagaceae",
+    "genus": "Fagus",
+    "species": "sylvatica",
+    "common_name": "European beech",
+    "description": "A large tree with smooth grey bark and glossy oval leaves, forming dense-canopied stands in mature forest. Also found as an ornamental planting at SIRCAA.",
+    "photo_filenames": [
+      "fagus-sylvatica_01.webp",
+      "fagus-sylvatica_02.webp",
+      "fagus-sylvatica_03.webp",
+      "fagus-sylvatica_04.webp",
+      "fagus-sylvatica_05.webp",
+      "fagus-sylvatica_06.webp",
+      "fagus-sylvatica_07.webp",
+      "fagus-sylvatica_08.webp",
+      "fagus-sylvatica_09.webp",
+      "fagus-sylvatica_10.webp",
+      "fagus-sylvatica_11.webp",
+      "fagus-sylvatica_12.webp",
+      "fagus-sylvatica_13.webp",
+      "fagus-sylvatica_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fagaceae",
+    "genus": "Quercus",
+    "species": "robur",
+    "common_name": "English oak",
+    "description": "A massive, long-lived tree with deeply lobed leaves and familiar acorns, a dominant presence in the Zone's mature forest. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "quercus-robur_01.webp",
+      "quercus-robur_02.webp",
+      "quercus-robur_03.webp",
+      "quercus-robur_04.webp",
+      "quercus-robur_05.webp",
+      "quercus-robur_06.webp",
+      "quercus-robur_07.webp",
+      "quercus-robur_08.webp",
+      "quercus-robur_09.webp",
+      "quercus-robur_10.webp",
+      "quercus-robur_11.webp",
+      "quercus-robur_12.webp",
+      "quercus-robur_13.webp",
+      "quercus-robur_14.webp",
+      "quercus-robur_15.webp",
+      "quercus-robur_16.webp",
+      "quercus-robur_17.webp",
+      "quercus-robur_18.webp",
+      "quercus-robur_19.webp",
+      "quercus-robur_20.webp",
+      "quercus-robur_21.webp",
+      "quercus-robur_22.webp",
+      "quercus-robur_23.webp",
+      "quercus-robur_24.webp",
+      "quercus-robur_25.webp",
+      "quercus-robur_26.webp",
+      "quercus-robur_27.webp",
+      "quercus-robur_28.webp",
+      "quercus-robur_29.webp",
+      "quercus-robur_30.webp",
+      "quercus-robur_31.webp",
+      "quercus-robur_32.webp",
+      "quercus-robur_33.webp",
+      "quercus-robur_34.webp",
+      "quercus-robur_35.webp",
+      "quercus-robur_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Amanita",
+    "species": "muscaria",
+    "common_name": "Fly agaric",
+    "description": "An unmistakable red-and-white spotted mushroom, common in birch and pine woodland. Toxic if eaten. Precise family: Amanitaceae.",
+    "photo_filenames": [
+      "amanita-muscaria_01.webp",
+      "amanita-muscaria_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Boletus",
+    "species": "sp.",
+    "common_name": "Bolete",
+    "description": "A pored (non-gilled) forest mushroom typical of the Boletus genus, found on the forest floor near trees. Precise family: Boletaceae.",
+    "photo_filenames": [
+      "boletus-sp_01.webp",
+      "boletus-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Fungi",
+    "species": "bracket-dark",
+    "common_name": "Bracket fungus (dark)",
+    "description": "A dark, crusty bracket-type fungus growing on tree bark - possibly resembling chaga (Inonotus obliquus), but not confidently identified to species from the texture alone. Not a formal scientific identification.",
+    "photo_filenames": [
+      "fungi-bracket-dark_01.webp",
+      "fungi-bracket-dark_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Fungi",
+    "species": "bracket-indet",
+    "common_name": "Shelf fungus (assorted)",
+    "description": "A mixed group of shelf/bracket fungi growing on tree bark, not confidently identified to species from the texture alone. Not a formal scientific identification.",
+    "photo_filenames": [
+      "fungi-bracket-indet_01.webp",
+      "fungi-bracket-indet_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Fungi",
+    "species": "bracket-pale",
+    "common_name": "Bracket fungus (pale)",
+    "description": "A pale, ringed bracket-type fungus growing on tree bark, not confidently identified to species from the texture alone. Not a formal scientific identification.",
+    "photo_filenames": [
+      "fungi-bracket-pale_01.webp",
+      "fungi-bracket-pale_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Fungi",
+    "species": "mixed-cluster",
+    "common_name": "Mixed forest mushrooms",
+    "description": "A dense cluster of assorted small forest-floor mushrooms of several types, not identified to species. Not a formal scientific identification.",
+    "photo_filenames": [
+      "fungi-mixed-cluster_01.webp",
+      "fungi-mixed-cluster_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Macrolepiota",
+    "species": "procera",
+    "common_name": "Parasol mushroom",
+    "description": "A tall mushroom with a large scaly cap and a distinctive snakeskin-patterned stem, found in grassy woodland edges. Precise family: Agaricaceae.",
+    "photo_filenames": [
+      "macrolepiota-procera_01.webp",
+      "macrolepiota-procera_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Fungi",
+    "genus": "Pleurotus",
+    "species": "ostreatus",
+    "common_name": "Oyster mushroom",
+    "description": "A shelf-forming mushroom growing in dense clusters on dead or dying tree trunks. Precise family: Pleurotaceae.",
+    "photo_filenames": [
+      "pleurotus-ostreatus_01.webp",
+      "pleurotus-ostreatus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Hypericaceae",
+    "genus": "Hypericum",
+    "species": "perforatum",
+    "common_name": "St. John's wort",
+    "description": "An upright perennial with small oval leaves dotted with translucent glands and bright yellow five-petaled flowers, common in meadows and along roadsides. Confirmed present near the CNPP itself - two research-grade iNaturalist observations fall within the plant site's immediate grounds. This species also turns out to be the plant growing in the center of the source texture filed under Achillea millefolium: yarrow's leaves are finely feathery and fern-dissected, while the simple, undivided leaves on the tall central stem in that image are a clean match for St. John's wort instead, so that image has been added here too. See also: Achillea millefolium, which shares the same source texture.",
+    "photo_filenames": [
+      "hypericum-perforatum_01.webp",
+      "hypericum-perforatum_02.webp",
+      "hypericum-perforatum_03.webp",
+      "hypericum-perforatum_web.jpg",
+      "achillea-millefolium_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Juglandaceae",
+    "genus": "Juglans",
+    "species": "regia",
+    "common_name": "Common walnut",
+    "description": "A large tree with compound leaves and a distinctive nut encased in a green husk, found around old homesteads and orchards.",
+    "photo_filenames": [
+      "juglans-regia_01.webp",
+      "juglans-regia_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Lamiaceae",
+    "genus": "Leonurus",
+    "species": "quinquelobatus",
+    "common_name": "Siberian motherwort",
+    "description": "A tall, deeply lobed-leaved perennial with whorls of small pink flowers along the stem, common on waste ground.",
+    "photo_filenames": [
+      "leonurus-quinquelobatus_01.webp",
+      "leonurus-quinquelobatus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Lamiaceae",
+    "genus": "Thymus",
+    "species": "serpyllum",
+    "common_name": "Wild thyme",
+    "description": "A low, mat-forming aromatic herb with tiny leaves and small pink-purple flower clusters, found on dry open ground. This texture (thymus-serpyllum_01.png) is a multi-specimen composite sheet; thyme is textures #3 and #4 from top left. The same sheet also shows Valerianella locusta / cornsalad (top left, appearing twice) and Daucus carota (positions #5 and #6 from top left) - see those entries for the same image with the other plants identified. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "thymus-serpyllum_01.webp",
+      "thymus-serpyllum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "wiry-thread-clusters",
+    "common_name": "Unidentified plant (wiry stems, thread-like clusters)",
+    "description": "Originally catalogued as Stag's-horn clubmoss (Lycopodium clavatum), but this texture (lycopodium-clavatum_01.png) doesn't show clubmoss's actual growth form - dense scale/needle leaves packed around the whole stem, ending in narrow upright cone-like strobili. Instead it shows tall wiry vertical stems with sparse feathery/bristly thread clusters at intervals, more consistent with a young conifer twig or a hanging lichen-type texture than ground-creeping clubmoss. Not identified to genus.",
+    "photo_filenames": [
+      "lycopodium-clavatum_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "mixed-dried-specimens",
+    "common_name": "Unidentified mixed dried forbs (multi-specimen sheet)",
+    "description": "Also originally catalogued under Stag's-horn clubmoss, but this texture (lycopodium-clavatum_02.png) is an unrelated dried-specimen sheet showing several different plants side by side, none matching clubmoss: multiple finely-dissected feathery-leaved stems (Artemisia/Tanacetum-type foliage), a couple of red-stemmed branching seed clusters (dock/knotweed-type), a tan dried grass or flower panicle, and one tangled reddish-brown wiry mass that reads more like a dodder (Cuscuta) infestation than a clubmoss frond. Too many distinct, overlapping specimens to confidently separate into individual entries - filed here as a mixed sheet rather than guessed at species level.",
+    "photo_filenames": [
+      "lycopodium-clavatum_02.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Malvaceae",
+    "genus": "Alcea",
+    "species": "rosea",
+    "common_name": "Common hollyhock",
+    "description": "A tall garden escapee with broad, rounded leaves and large showy flowers, persisting around abandoned homesteads.",
+    "photo_filenames": [
+      "alcea-rosea_01.webp",
+      "alcea-rosea_02.webp",
+      "alcea-rosea_03.webp",
+      "alcea-rosea_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Malvaceae",
+    "genus": "Tilia",
+    "species": "cordata",
+    "common_name": "Small-leaved lime",
+    "description": "A tree with heart-shaped leaves and fragrant pale yellow flowers, common in mixed forest and old village plantings.",
+    "photo_filenames": [
+      "tilia-cordata_01.webp",
+      "tilia-cordata_02.webp",
+      "tilia-cordata_03.webp",
+      "tilia-cordata_04.webp",
+      "tilia-cordata_05.webp",
+      "tilia-cordata_06.webp",
+      "tilia-cordata_07.webp",
+      "tilia-cordata_08.webp",
+      "tilia-cordata_09.webp",
+      "tilia-cordata_10.webp",
+      "tilia-cordata_11.webp",
+      "tilia-cordata_12.webp",
+      "tilia-cordata_13.webp",
+      "tilia-cordata_14.webp",
+      "tilia-cordata_15.webp",
+      "tilia-cordata_16.webp",
+      "tilia-cordata_17.webp",
+      "tilia-cordata_18.webp",
+      "tilia-cordata_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Malvaceae",
+    "genus": "Tilia",
+    "species": "platyphyllos",
+    "common_name": "Large-leaved lime",
+    "description": "A tree closely related to the small-leaved lime, with larger, downy-backed heart-shaped leaves.",
+    "photo_filenames": [
+      "tilia-platyphyllos_01.webp",
+      "tilia-platyphyllos_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Moraceae",
+    "genus": "Morus",
+    "species": "alba",
+    "common_name": "White mulberry",
+    "description": "A young seedling of the white mulberry tree, with broad toothed leaves; mature specimens bear sweet white-to-pink fruit.",
+    "photo_filenames": [
+      "morus-alba_01.webp",
+      "morus-alba_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Nymphaeaceae",
+    "genus": "Nymphaea",
+    "species": "candida",
+    "common_name": "Dwarf water lily",
+    "description": "A floating-leaved aquatic perennial with white flowers, smaller overall than the common white water lily, found in still ponds and slow water. Note: the expanded local iNaturalist extent confirms Nymphaea alba in the area but not N. candida - technically the opposite of this ID. The texture and in-game plant are still almost certainly meant to be the dwarf water lily regardless (the smaller flower and tighter petal count are a clean match, and candida simply reads better than the coarser, more sprawling alba). Recorded here as a discrepancy rather than corrected away - perhaps just another small working of the Zone.",
+    "photo_filenames": [
+      "nymphaea-candida-alba_01.webp",
+      "nymphaea-candida-alba_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Oleaceae",
+    "genus": "Syringa",
+    "species": "vulgaris",
+    "common_name": "Common lilac",
+    "description": "A woody shrub with heart-shaped leaves and fragrant purple flower clusters, often persisting long after the gardens it was planted in have gone wild. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "syringa-vulgaris_01.webp",
+      "syringa-vulgaris_02.webp",
+      "syringa-vulgaris_03.webp",
+      "syringa-vulgaris_04.webp",
+      "syringa-vulgaris_05.webp",
+      "syringa-vulgaris_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Oxalidaceae",
+    "genus": "Oxalis",
+    "species": "acetosella",
+    "common_name": "Wood sorrel",
+    "description": "A low woodland perennial with clover-like, folding leaflets and small white flowers, found in shaded forest floor patches. No texture file has been captured for this species yet. Checked against the expanded local iNaturalist extent, which shows Oxalis stricta and O. dillenii (yellow-flowered, upright, visually distinct) instead of acetosella - but with no texture to compare and acetosella being an extremely common, easily-overlooked forest-floor species across Ukraine regardless, this is more likely a small-scale sampling gap than a real error. Left as-is.",
+    "photo_filenames": [
+      "oxalis-acetosella_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Papaveraceae",
+    "genus": "Chelidonium",
+    "species": "majus",
+    "common_name": "Greater celandine",
+    "description": "A weedy perennial with lobed blue-green leaves, small yellow flowers, and orange latex sap, common near old walls and ruins.",
+    "photo_filenames": [
+      "chelidonium-majus_01.webp",
+      "chelidonium-majus_02.webp",
+      "chelidonium-majus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Papaveraceae",
+    "genus": "Papaver",
+    "species": "rhoeas var. somniferoides",
+    "common_name": "Corn poppy (Poppy Field anomaly)",
+    "description": "An erect annual poppy with finely dissected, bristly-hairy leaves and slender hairy stems - foliage that matches Papaver rhoeas (corn poppy) far better than Papaver somniferum (opium poppy), despite the source game files labeling this texture set \"papaver-somniferum.\" True opium poppy is glabrous and glaucous, with coarsely lobed, cabbage-like leaves; the hairy, fern-cut foliage documented here is textbook corn poppy, right down to the dark basal blotch on each scarlet petal. Reclassified accordingly.\n\nWhat earns this population its own varietal name - Papaver rhoeas var. somniferoides, proposed here rather than formally described - is the anomaly's effect, which has nothing to do with ordinary corn poppy chemistry. P. rhoeas normally produces only trace, non-narcotic alkaloids (rhoeadine and relatives); it is not a source of morphine. The stand growing within the Lesser Zone's Poppy Field anomaly nonetheless releases a continuous, deepening narcosis on exposure indistinguishable in effect from a massive opioid dose - subjects who linger do not wake. Field botanists have taken to calling this variety \"somniferoides\" (\"opium-poppy-like\") for the effect alone, since nothing in the plant's own biochemistry should produce it; the anomaly appears to be inducing a narcotic aerosol the species has no natural machinery for, consistent with the Zone's broader habit of amplifying or fabricating biochemistry rather than merely mutating existing pathways. Specimen collection is not recommended without full-face respiratory protection, and even then only at the field's margins. See also: Zonanthus occultodora (\"Weird Flower\"), a second anomalous species found growing within the same Poppy Field.",
+    "photo_filenames": [
+      "papaver-somniferum_01.webp",
+      "papaver-rhoeas_web.jpg"
+    ],
+    "anomalous": true,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Pinaceae",
+    "genus": "Picea",
+    "species": "abies",
+    "common_name": "Norway spruce",
+    "description": "Norway spruce (Picea abies), a tall evergreen conifer with drooping branches, stiff four-sided needles borne singly (not in clusters), and long pendulous cones (10-18 cm) - native and common throughout central and eastern European forests, including the Zone. This entry originally carried a full 23-image tree-texture bundle (mislabeled \"Abies alba\" in the source folder); on closer inspection most of those images show a deciduous, cluster-needled conifer that matches European larch far better - see Larix decidua. Only image 21 is kept here as the clearest match for true spruce.",
+    "photo_filenames": [
+      "picea-abies_21.webp",
+      "picea-abies_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Pinaceae",
+    "genus": "Larix",
+    "species": "decidua",
+    "common_name": "European larch",
+    "description": "European larch (Larix decidua), a large deciduous conifer native to the mountains of central Europe and locally naturalized further north and east, including parts of Ukrainian Polissia. Unlike true firs and spruces, larch drops its soft, light-green needles each autumn after they turn gold - a trait that makes stands of it easy to pick out in the Zone's forests come fall. Needles grow in dense whorled clusters on short spur shoots; small, upright ovoid cones (2-6 cm) start pinkish-red and mature to brown, often persisting on the branch for years. This entry corrects an earlier mix-up: the texture set was originally lumped in with Picea abies under a mislabeled \"Abies alba\" source folder. Cone shape and needle clustering visible across the bundle point to larch rather than spruce for most of these tree models - images 1-20, 22, and 23 have been reclassified here, while image 21, a better match for true spruce's stiff, singly-attached needles, stays under Picea abies.",
+    "photo_filenames": [
+      "picea-abies_01.webp",
+      "picea-abies_02.webp",
+      "picea-abies_03.webp",
+      "picea-abies_04.webp",
+      "picea-abies_05.webp",
+      "picea-abies_06.webp",
+      "picea-abies_07.webp",
+      "picea-abies_08.webp",
+      "picea-abies_09.webp",
+      "picea-abies_10.webp",
+      "picea-abies_11.webp",
+      "picea-abies_12.webp",
+      "picea-abies_13.webp",
+      "picea-abies_14.webp",
+      "picea-abies_15.webp",
+      "picea-abies_16.webp",
+      "picea-abies_17.webp",
+      "picea-abies_18.webp",
+      "picea-abies_19.webp",
+      "picea-abies_20.webp",
+      "picea-abies_22.webp",
+      "picea-abies_23.webp",
+      "larix-decidua_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Pinaceae",
+    "genus": "Pinus",
+    "species": "sylvestris",
+    "common_name": "Scots pine",
+    "description": "Scots pine (Pinus sylvestris), the most widespread pine in Eurasia and the dominant conifer of Ukrainian Polissia's sandy lowland forests - exactly the terrain around the Chernobyl Exclusion Zone. Distinctive flaking orange-red bark on the upper trunk, blue-green needles paired in twos, and small (3-7 cm) egg-shaped cones. Previously catalogued only to genus level as \"Pinus sp.\" given the large number of individual tree texture variants (burned, dry, red/dead, and healthy); the cone and needle shapes visible across the set consistently match Scots pine rather than any other regional pine, so the entry has been identified to species. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "pinus-sp_01.webp",
+      "pinus-sp_02.webp",
+      "pinus-sp_03.webp",
+      "pinus-sp_04.webp",
+      "pinus-sp_05.webp",
+      "pinus-sp_06.webp",
+      "pinus-sp_07.webp",
+      "pinus-sp_08.webp",
+      "pinus-sp_09.webp",
+      "pinus-sp_10.webp",
+      "pinus-sp_11.webp",
+      "pinus-sp_12.webp",
+      "pinus-sp_13.webp",
+      "pinus-sp_14.webp",
+      "pinus-sp_15.webp",
+      "pinus-sp_16.webp",
+      "pinus-sp_17.webp",
+      "pinus-sp_18.webp",
+      "pinus-sp_19.webp",
+      "pinus-sp_20.webp",
+      "pinus-sp_21.webp",
+      "pinus-sp_22.webp",
+      "pinus-sp_23.webp",
+      "pinus-sp_24.webp",
+      "pinus-sp_25.webp",
+      "pinus-sp_26.webp",
+      "pinus-sp_27.webp",
+      "pinus-sp_28.webp",
+      "pinus-sp_29.webp",
+      "pinus-sp_30.webp",
+      "pinus-sp_31.webp",
+      "pinus-sp_32.webp",
+      "pinus-sp_33.webp",
+      "pinus-sp_34.webp",
+      "pinus-sp_35.webp",
+      "pinus-sp_36.webp",
+      "pinus-sp_37.webp",
+      "pinus-sp_38.webp",
+      "pinus-sp_39.webp",
+      "pinus-sp_40.webp",
+      "pinus-sp_41.webp",
+      "pinus-sp_42.webp",
+      "pinus-sp_43.webp",
+      "pinus-sp_44.webp",
+      "pinus-sp_45.webp",
+      "pinus-sp_46.webp",
+      "pinus-sp_47.webp",
+      "pinus-sp_48.webp",
+      "pinus-sp_49.webp",
+      "pinus-sp_50.webp",
+      "pinus-sp_51.webp",
+      "pinus-sp_52.webp",
+      "pinus-sp_53.webp",
+      "pinus-sp_54.webp",
+      "pinus-sp_55.webp",
+      "pinus-sp_56.webp",
+      "pinus-sylvestris_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Plantaginaceae",
+    "genus": "Linaria",
+    "species": "vulgaris",
+    "common_name": "Yellow toadflax",
+    "description": "A slender perennial with narrow blue-green leaves and snapdragon-like yellow flowers, common on dry roadsides and waste ground.",
+    "photo_filenames": [
+      "linaria-vulgaris_01.webp",
+      "linaria-vulgaris_02.webp",
+      "linaria-vulgaris_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Plantaginaceae",
+    "genus": "Plantago",
+    "species": "major",
+    "common_name": "Broadleaf plantain",
+    "description": "A low rosette-forming perennial with broad ribbed leaves and a narrow flower spike, extremely common on trodden and disturbed ground.",
+    "photo_filenames": [
+      "plantago-major_01.webp",
+      "plantago-major_02.webp",
+      "plantago-major_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Agrostis",
+    "species": "capillaris",
+    "common_name": "Colonial bentgrass",
+    "description": "A fine-bladed grass forming loose tufts, common in meadows and disturbed fields.",
+    "photo_filenames": [
+      "agrostis-capillaris_01.webp",
+      "agrostis-capillaris_web.jpeg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Avenula",
+    "species": "pubescens",
+    "common_name": "Downy oat-grass",
+    "description": "A soft, downy-leaved grass of dry grasslands, with loose drooping seed heads.",
+    "photo_filenames": [
+      "avenula-pubescens_01.webp",
+      "avenula-pubescens_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Bromus",
+    "species": "sterilis",
+    "common_name": "Poverty brome",
+    "description": "A slender annual grass with drooping, open seed heads, common on disturbed dry ground.",
+    "photo_filenames": [
+      "bromus-sterilis_01.webp",
+      "bromus-sterilis_web.jpeg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Dactylis",
+    "species": "glomerata",
+    "common_name": "Orchard grass",
+    "description": "A tussock-forming grass with dense, one-sided flower clusters, common in meadows and along field edges.",
+    "photo_filenames": [
+      "dactylis-glomerata_01.webp",
+      "dactylis-glomerata_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Digitaria",
+    "species": "sp.",
+    "common_name": "Crabgrass",
+    "description": "A low-spreading grass with finger-like seed heads, common in disturbed and cultivated ground; only identified to genus level from the available texture.",
+    "photo_filenames": [
+      "digitaria-sp_01.webp",
+      "digitaria-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Echinochloa",
+    "species": "crus-galli",
+    "common_name": "Barnyard grass",
+    "description": "A coarse annual grass with broad leaves and bristly, branching seed heads, common in wet disturbed ground.",
+    "photo_filenames": [
+      "echinochloa-crus-galli_01.webp",
+      "echinochloa-crus-galli_02.webp",
+      "echinochloa-crus-galli_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Elymus",
+    "species": "repens",
+    "common_name": "Couch grass",
+    "description": "A vigorous, spreading grass with tough underground rhizomes, common on disturbed ground and field margins.",
+    "photo_filenames": [
+      "elymus-repens_01.webp",
+      "elymus-repens_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Festuca",
+    "species": "ovina",
+    "common_name": "Sheep fescue",
+    "description": "A fine, bristly-leaved tussock grass of dry, poor grassland.",
+    "photo_filenames": [
+      "festuca-ovina_01.webp",
+      "festuca-ovina_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Hordeum",
+    "species": "murinum",
+    "common_name": "Wall barley",
+    "description": "A bristly-headed annual grass common along paths, walls, and waste ground.",
+    "photo_filenames": [
+      "hordeum-murinum_01.webp",
+      "hordeum-murinum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Koeleria",
+    "species": "macrantha",
+    "common_name": "Junegrass",
+    "description": "A slender tufted grass with a dense, spike-like flowerhead, common on dry open grassland.",
+    "photo_filenames": [
+      "koeleria-macrantha_01.webp",
+      "koeleria-macrantha_02.webp",
+      "koeleria-macrantha_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Lolium",
+    "species": "perenne",
+    "common_name": "Perennial ryegrass",
+    "description": "A common turf and pasture grass with glossy, folded leaf blades, found in meadows and mowed ground.",
+    "photo_filenames": [
+      "lolium-perenne_01.webp",
+      "lolium-perenne_02.webp",
+      "lolium-perenne_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Alopecurus",
+    "species": "sp.",
+    "common_name": "Foxtail grass",
+    "description": "A wiry grass with dense, soft cylindrical seed spikes; only identified to genus level from the available texture. Reclassified from \"Mnesithea sp.\" (jointtail grass) - that genus is tropical/subtropical (Asia, Africa, Australia, Pacific) with no European range at all, and its own reference photo showed a completely different-looking savanna bunchgrass in what was clearly the wrong habitat. The texture's dense, soft, cylindrical green spikes are a much better match for Alopecurus (foxtail grass), a common and widespread Eurasian meadow grass genus.",
+    "photo_filenames": [
+      "mnesithea-sp_01.webp",
+      "alopecurus-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Phalaris",
+    "species": "arundinacea",
+    "common_name": "Reed canary grass",
+    "description": "A tall, broad-leaved wetland grass, often forming dense stands along riverbanks and ditches.",
+    "photo_filenames": [
+      "phalaris-arundinacea_01.webp",
+      "phalaris-arundinacea_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Phleum",
+    "species": "pratense",
+    "common_name": "Timothy grass",
+    "description": "A tall meadow grass with a dense, cylindrical seed head, common in pastures and along field edges.",
+    "photo_filenames": [
+      "phleum-pratense_01.webp",
+      "phleum-pratense_02.webp",
+      "phleum-pratense_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Phragmites",
+    "species": "australis",
+    "common_name": "Common reed",
+    "description": "A tall wetland grass forming dense stands with feathery seed plumes, common along the Zone's rivers, marshes, and flooded lowlands.",
+    "photo_filenames": [
+      "phragmites-australis_01.webp",
+      "phragmites-australis_02.webp",
+      "phragmites-australis_03.webp",
+      "phragmites-australis_04.webp",
+      "phragmites-australis_05.webp",
+      "phragmites-australis_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Setaria",
+    "species": "pumila",
+    "common_name": "Yellow foxtail",
+    "description": "A bristly-headed annual grass with a dense, cylindrical golden seed spike, common in cultivated and waste ground.",
+    "photo_filenames": [
+      "setaria-pumila_01.webp",
+      "setaria-pumila_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Poaceae",
+    "genus": "Triticum",
+    "species": "aestivum",
+    "common_name": "Common wheat",
+    "description": "A cultivated cereal grass (Foodstuffs), occasionally found gone feral at the margins of old collective fields.",
+    "photo_filenames": [
+      "triticum-aestivum_01.webp",
+      "triticum-aestivum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Polygonaceae",
+    "genus": "Persicaria",
+    "species": "amphibia",
+    "common_name": "Water knotweed",
+    "description": "A smooth-stemmed wetland perennial with lance-shaped leaves and dense spikes of small pink-white flowers. Reclassified from Persicaria glabra, a more warm-temperate/pantropical species not found in the expanded local iNaturalist extent; Persicaria amphibia, a very common Eurasian wetland knotweed with a near-identical look from texture alone, is confirmed locally instead.",
+    "photo_filenames": [
+      "persicaria-glabra_01.webp",
+      "persicaria-amphibia_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Polygonaceae",
+    "genus": "Polygonum",
+    "species": "aviculare",
+    "common_name": "Common knotgrass",
+    "description": "A low, wiry-stemmed annual with small oval leaves and tiny pink-white flowers, common in trodden and disturbed ground.",
+    "photo_filenames": [
+      "polygonum-aviculare_01.webp",
+      "polygonum-aviculare_02.webp",
+      "polygonum-aviculare_03.webp",
+      "polygonum-aviculare_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Polygonaceae",
+    "genus": "Rumex",
+    "species": "sp.",
+    "common_name": "Dock",
+    "description": "A coarse perennial with large leaves and tall spikes of rust-colored seed clusters, common in damp disturbed ground; only identified to genus level from the available texture.",
+    "photo_filenames": [
+      "rumex-sp_01.webp",
+      "rumex-sp_02.webp",
+      "rumex-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Ranunculaceae",
+    "genus": "Hepatica",
+    "species": "nobilis",
+    "common_name": "Liverleaf",
+    "description": "A low woodland perennial with kidney-shaped, three-lobed leaves and star-shaped violet-blue flowers (no true petals - the color comes from petal-like sepals) surrounding a conspicuous cluster of white, yellow-tipped stamens; found in shaded forest floor patches. Previously catalogued as Anemone nemorosa (wood anemone), but the source texture shows a purple/blue star-shaped flower with prominent stamens on rounded lobed leaves - not a match for true wood anemone's white flowers and deeply dissected leaves. Hepatica is taxonomically close enough to Anemone to be classified as Anemone hepatica by some authorities, which likely explains the mix-up. Relabeled accordingly. See also: Hepatica nobilis var. chornobylensis, a scarlet-flowered variant of this same plant found growing nearer anomalies.",
+    "photo_filenames": [
+      "anemone-nemorosa_01.webp",
+      "hepatica-nobilis_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Ranunculaceae",
+    "genus": "Hepatica",
+    "species": "nobilis var. chornobylensis",
+    "common_name": "Chornobylensis liverleaf",
+    "description": "Identical to common Hepatica nobilis in every respect - leaf shape, growth habit, stamen cluster - except flower color: a saturated scarlet-red rather than the species' usual violet-blue. Real-world Hepatica nobilis has no red-flowered wild form; the closest natural variation runs toward pink, never this vivid. Field botanists working the Zone have taken to calling it var. chornobylensis (not a valid taxonomic designation, just a convenient field label) on the assumption it's a cosmetic quirk of the local anomaly fields rather than a genuine pigment mutation - the plant behaves exactly like its ordinary blue-flowered relative in every other way. Harmless to observe, and it must be said: for a flower growing this close to whatever is warping it, it's a strikingly pretty little thing.",
+    "photo_filenames": [
+      "anemone-nemorosa_02.webp"
+    ],
+    "anomalous": true,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Agrimonia",
+    "species": "eupatoria",
+    "common_name": "Common agrimony",
+    "description": "A slender perennial with toothed compound leaves and a tall spike of small yellow flowers, found along field edges.",
+    "photo_filenames": [
+      "agrimonia-eupatoria_01.webp",
+      "agrimonia-eupatoria_02.webp",
+      "agrimonia-eupatoria_03.webp",
+      "agrimonia-eupatoria_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Malus",
+    "species": "domestica",
+    "common_name": "Apple",
+    "description": "A cultivated fruit tree (Foodstuffs), often found persisting as a feral remnant of old orchards near abandoned homesteads.",
+    "photo_filenames": [
+      "malus-domestica_01.webp",
+      "malus-domestica_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Potentilla",
+    "species": "sp.",
+    "common_name": "Cinquefoil (unidentified species)",
+    "description": "A low perennial with palmate leaflets and small five-petaled yellow flowers, typical of the cinquefoil genus; only identified to genus level. This entry and the Unidentified eelgrass-like grass entry share the same source photo (also filed separately as unidentified-eelgrass-like-grass_01.png) - plant texture on bottom-left of image, distinct from the broad strap-leaved grass blades that dominate the rest of it.",
+    "photo_filenames": [
+      "potentilla-sp_01.webp",
+      "potentilla-sp_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Prunus",
+    "species": "cerasus",
+    "common_name": "Sour cherry",
+    "description": "A small tree with glossy toothed leaves and tart red fruit, often found persisting around old orchards and homesteads.",
+    "photo_filenames": [
+      "prunus-cerasus_01.webp",
+      "prunus-cerasus_02.webp",
+      "prunus-cerasus_03.webp",
+      "prunus-cerasus_04.webp",
+      "prunus-cerasus_05.webp",
+      "prunus-cerasus_06.webp",
+      "prunus-cerasus_07.webp",
+      "prunus-cerasus_08.webp",
+      "prunus-cerasus_09.webp",
+      "prunus-cerasus_10.webp",
+      "prunus-cerasus_11.webp",
+      "prunus-cerasus_12.webp",
+      "prunus-cerasus_13.webp",
+      "prunus-cerasus_14.webp",
+      "prunus-cerasus_15.webp",
+      "prunus-cerasus_16.webp",
+      "prunus-cerasus_17.webp",
+      "prunus-cerasus_18.webp",
+      "prunus-cerasus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Prunus",
+    "species": "spinosa",
+    "common_name": "Blackthorn",
+    "description": "A dense, thorny shrub with small white spring flowers and dark sloe fruit, common in hedgerows and scrubland.",
+    "photo_filenames": [
+      "prunus-spinosa_01.webp",
+      "prunus-spinosa_02.webp",
+      "prunus-spinosa_03.webp",
+      "prunus-spinosa_04.webp",
+      "prunus-spinosa_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Rosa",
+    "species": "canina / cinnamomea",
+    "common_name": "Dog or Cinnamon rose",
+    "description": "A thorny shrub rose with pink flowers and red hips, common in hedgerows and scrub; two similar candidate species noted in the source material.",
+    "photo_filenames": [
+      "rosa-canina-cinnamomea_01.webp",
+      "rosa-canina-cinnamomea_02.webp",
+      "rosa-canina-cinnamomea_03.webp",
+      "rosa-canina-cinnamomea_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Rubus",
+    "species": "caesius",
+    "common_name": "European dewberry",
+    "description": "A trailing, weakly-thorned bramble with three-lobed leaves and dark berries covered in a waxy blue-grey bloom (the source of \"caesius,\" Latin for bluish-grey) - distinguishes it from blackberry at a glance even before tasting. Edible in real life, but not flagged as a Foodstuffs item here since it isn't confirmed as a catalogued in-game item. No in-game texture confirmed yet; added on the strength of a probable in-game sighting, pending a screenshot to verify against the reference photo below.",
+    "photo_filenames": [
+      "rubus-caesius_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rubiaceae",
+    "genus": "Galium",
+    "species": "aparine",
+    "common_name": "Cleavers",
+    "description": "A scrambling, weak-stemmed plant with whorled leaves and small clinging fruit, common in fields and hedgerows. Reclassified from \"Galium arvense\" - it turns out that's not a validly-recognized name at all; the combination properly belongs to a different genus entirely (Asperula arvensis, field madder, which looks quite different - broader leaves, showier blue flowers). The texture's narrow whorled leaves and small axillary fruit clusters are genuine Galium and a good match for cleavers, the most common bedstraw species and confirmed in the expanded local iNaturalist extent.",
+    "photo_filenames": [
+      "galium-arvense_01.webp",
+      "galium-aparine_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rutaceae",
+    "genus": "Citrus",
+    "species": "reticulata",
+    "common_name": "Mandarin orange",
+    "description": "A cultivated citrus fruit (Foodstuffs); not native to the Zone's climate, presumably encountered as stored or traded produce rather than growing wild.",
+    "photo_filenames": [
+      "citrus-reticulata_01.webp",
+      "citrus-reticulata_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Salicaceae",
+    "genus": "Populus",
+    "species": "nigra",
+    "common_name": "Black poplar",
+    "description": "A tall, fast-growing tree with diamond-shaped leaves, common along rivers and in the Zone's overgrown lowlands. Found growing near CNPP (2026). Leaves on bottom-left of composite image (populus-nigra_01.png) - a shared multi-plant reference sheet also used for the willow, Norway maple, and two Unidentified entries (twig fragments and small toothed leaves); see those entries for the same image with other plants identified.",
+    "photo_filenames": [
+      "populus-nigra_01.webp",
+      "populus-nigra_02.webp",
+      "populus-nigra_03.webp",
+      "populus-nigra_04.webp",
+      "populus-nigra_05.webp",
+      "populus-nigra_06.webp",
+      "populus-nigra_07.webp",
+      "populus-nigra_08.webp",
+      "populus-nigra_09.webp",
+      "populus-nigra_10.webp",
+      "populus-nigra_11.webp",
+      "populus-nigra_12.webp",
+      "populus-nigra_13.webp",
+      "populus-nigra_14.webp",
+      "populus-nigra_15.webp",
+      "populus-nigra_16.webp",
+      "populus-nigra_17.webp",
+      "populus-nigra_18.webp",
+      "populus-nigra_19.webp",
+      "populus-nigra_20.webp",
+      "populus-nigra_21.webp",
+      "populus-nigra_22.webp",
+      "populus-nigra_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Salicaceae",
+    "genus": "Populus",
+    "species": "tremula",
+    "common_name": "European aspen",
+    "description": "A slender tree with rounded leaves on flattened stalks that flutter in the slightest breeze, common in mixed forest. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "populus-tremula_01.webp",
+      "populus-tremula_02.webp",
+      "populus-tremula_03.webp",
+      "populus-tremula_04.webp",
+      "populus-tremula_05.webp",
+      "populus-tremula_06.webp",
+      "populus-tremula_07.webp",
+      "populus-tremula_08.webp",
+      "populus-tremula_09.webp",
+      "populus-tremula_10.webp",
+      "populus-tremula_11.webp",
+      "populus-tremula_12.webp",
+      "populus-tremula_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Salicaceae",
+    "genus": "Salix",
+    "species": "rosmarinifolia",
+    "common_name": "Rosemary willow",
+    "description": "A willow shrub with narrow, rosemary-like leaves, common along riverbanks and in damp lowland ground. Identified to species as Salix rosmarinifolia (narrowed down from an earlier multi-candidate listing that also included white, violet, and bay willow). Thin leaves in top-left of composite image (salix-alba-rosmarinifolia-acutifolia-pentandra_01.png); the rest of that texture shows unrelated dried/autumn foliage and bare twig fragments not counted toward this ID.",
+    "photo_filenames": [
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_01.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_02.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_03.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_04.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_05.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_06.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_07.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_08.webp",
+      "salix-alba-rosmarinifolia-acutifolia-pentandra_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Salicaceae",
+    "genus": "Salix",
+    "species": "sp. (2)",
+    "common_name": "Willow (unidentified)",
+    "description": "A willow of uncertain species, with narrow-elongated, finely toothed leaves on reddish-brown twigs. Catalogued separately from the other Salix folder since the two batches of texture weren't confirmed to be the same species. Checked against the expanded local iNaturalist extent, which confirms several willow species in the area (S. cinerea, caprea, alba, triandra, pentandra, acutifolia, plus S. rosmarinifolia, already claimed by the other willow entry) - the leaf shape here is a reasonable, non-certain match for Salix triandra (almond willow), but not confident enough to commit to species without bark or catkin detail.",
+    "photo_filenames": [
+      "salix-sp-2_01.webp",
+      "salix-sp-2_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Santalaceae",
+    "genus": "Viscum",
+    "species": "album",
+    "common_name": "European mistletoe",
+    "description": "A parasitic evergreen shrub growing in the canopies of host trees, with paired leathery leaves and white berries - the available texture shows it growing within a maple canopy. Found growing near CNPP (2026). Plant on edges of composite image - small twiggy sprigs with paired leaflets tucked into the corners, with maple bark and leaves dominating the center of the frame.",
+    "photo_filenames": [
+      "viscum-album_01.webp",
+      "viscum-album_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Sapindaceae",
+    "genus": "Acer",
+    "species": "negundo",
+    "common_name": "Boxelder",
+    "description": "A fast-growing maple with compound, ash-like leaves, often found colonizing disturbed ground near the Zone's abandoned structures.",
+    "photo_filenames": [
+      "acer-negundo_01.webp",
+      "acer-negundo_02.webp",
+      "acer-negundo_03.webp",
+      "acer-negundo_04.webp",
+      "acer-negundo_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Sapindaceae",
+    "genus": "Acer",
+    "species": "platanoides",
+    "common_name": "Norway maple",
+    "description": "A broad-crowned maple with five-lobed leaves and milky sap in the leaf stalks, common in mixed forest stands. The source folder notes some textures may actually belong to the similar sycamore maple (Acer pseudoplatanus). Found growing near CNPP (2026). acer-platanoides_04.png is the same shared multi-plant reference sheet used for the willow, black poplar, and two Unidentified entries - the lobed autumn-colored maple leaves in the top right of that image are this species; see those other entries for the same image with other plants identified.",
+    "photo_filenames": [
+      "acer-platanoides_01.webp",
+      "acer-platanoides_02.webp",
+      "acer-platanoides_03.webp",
+      "acer-platanoides_04.webp",
+      "acer-platanoides_05.webp",
+      "acer-platanoides_06.webp",
+      "acer-platanoides_07.webp",
+      "acer-platanoides_08.webp",
+      "acer-platanoides_09.webp",
+      "acer-platanoides_10.webp",
+      "acer-platanoides_11.webp",
+      "acer-platanoides_12.webp",
+      "acer-platanoides_13.webp",
+      "acer-platanoides_14.webp",
+      "acer-platanoides_15.webp",
+      "acer-platanoides_16.webp",
+      "acer-platanoides_17.webp",
+      "acer-platanoides_18.webp",
+      "acer-platanoides_19.webp",
+      "acer-platanoides_20.webp",
+      "acer-platanoides_21.webp",
+      "acer-platanoides_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Melanthiaceae",
+    "genus": "Paris",
+    "species": "quadrifolia",
+    "common_name": "Herb Paris",
+    "description": "A European woodland perennial, genuinely native to Ukraine, with a single whorl of broad leaves (typically four) beneath a distinctive star-shaped green-yellow flower that persists around a single ripening blue-black berry. Originally catalogued as Deadly nightshade (Atropa belladonna), but the texture (atropa-belladonna_01.png) doesn't show belladonna's foliage at all. Re-examined: the dark blue-black berry (top left) belongs with a separate cluster of narrow leaf/tepal fragments and a dried, papery, star-shaped perianth remnant (top right) - a clean match for Herb Paris's berry-in-a-star-shaped-husk look - not with the large toothed ovoid leaves that dominate the rest of the frame (see the companion Prunus padus / bird cherry entry, sharing this same image). Confirmed over the earlier alternative (Solomon's seal) on the strength of the star-shaped remnant, which Solomon's seal's bell-shaped flowers don't explain. The old (wrong-species) Atropa belladonna web photo was removed rather than kept on the abandoned ID.",
+    "photo_filenames": [
+      "atropa-belladonna_01.webp",
+      "paris-quadrifolia_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Rosaceae",
+    "genus": "Prunus",
+    "species": "padus",
+    "common_name": "Bird cherry",
+    "description": "The large ovate leaves that dominate atropa-belladonna_01.png (also filed as the companion Herb Paris / Paris quadrifolia entry, which covers the berry and tepal/perianth fragments in the corners of the same image). Identified as Prunus padus: the abrupt drip-tip, fine sharp marginal serration, and dark dull-green leaf color are all a clean match, and bird cherry is a common native of Ukrainian floodplain and Polissia forest, plausible for the Zone. Not confirmed by flower or fruit (none visible in this texture), but the leaf shape alone is a strong match.",
+    "photo_filenames": [
+      "atropa-belladonna_01.webp",
+      "prunus-padus_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Solanaceae",
+    "genus": "Solanum",
+    "species": "tuberosum",
+    "common_name": "Potato",
+    "description": "A cultivated tuber crop (Foodstuffs), occasionally found persisting in the remains of old fields.",
+    "photo_filenames": [
+      "solanum-tuberosum_01.webp",
+      "solanum-tuberosum_02.webp",
+      "solanum-tuberosum_03.webp",
+      "solanum-tuberosum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": true,
+    "ornamental": false
+  },
+  {
+    "family": "Typhaceae",
+    "genus": "Typha",
+    "species": "latifolia",
+    "common_name": "Broadleaf cattail",
+    "description": "A tall wetland plant with strap-like leaves and a dense brown, sausage-shaped flower spike, common along the Zone's ponds and marshes. The source folder notes the narrower-leaved Typha angustifolia is similar and easily confused with it. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "typha-latifolia_01.webp",
+      "typha-latifolia_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Ulmaceae",
+    "genus": "Ulmus",
+    "species": "laevis",
+    "common_name": "European white elm",
+    "description": "A tree with asymmetrical, toothed leaves and long-stalked flowers/fruit that flutter in the wind, found along riverbanks and lowland forest.",
+    "photo_filenames": [
+      "ulmus-laevis_01.webp",
+      "ulmus-laevis_02.webp",
+      "ulmus-laevis_03.webp",
+      "ulmus-laevis_04.webp",
+      "ulmus-laevis_05.webp",
+      "ulmus-laevis_06.webp",
+      "ulmus-laevis_07.webp",
+      "ulmus-laevis_08.webp",
+      "ulmus-laevis_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Ulmaceae",
+    "genus": "Ulmus",
+    "species": "glabra",
+    "common_name": "Wych elm",
+    "description": "A hardy elm with broad, rough-textured, sharply-toothed leaves. Reclassified from Ulmus pumila (Siberian elm, an Asian species mostly known in Europe as an ornamental/shelterbelt planting): pumila wasn't found in the expanded local iNaturalist extent, while Ulmus glabra was, alongside the already-catalogued U. laevis. No visual evidence either way - this entry's only candidate texture (T_gra_salix_a_01_D_i.png) was clearly a willow leaf sprig, not an elm, and was left out rather than shown as a wrong photo, so this plant still has no in-game image, just the swapped ID. Found growing near CNPP (2026).",
+    "photo_filenames": [
+      "ulmus-glabra_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Lichen",
+    "species": "various",
+    "common_name": "Lichen",
+    "description": "A crusty, symbiotic fungus-and-alga growth found on bark, rock, and old structures. Not identified to species - catalogued as a general category rather than a formal scientific identification.",
+    "photo_filenames": [
+      "lichen-various_01.webp",
+      "lichen-various_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Bryaceae",
+    "genus": "Bryum",
+    "species": "caespiticium",
+    "common_name": "Tufted thread-moss",
+    "description": "A low, soft, cushion-forming moss found on damp soil, bark, and stonework throughout the Zone. Identified to species as tufted thread-moss (narrowed down from a general \"Moss (various)\" placeholder).",
+    "photo_filenames": [
+      "moss-various_01.webp",
+      "moss-various_02.webp",
+      "moss-various_03.webp",
+      "moss-various_04.webp",
+      "moss-various_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "eelgrass-like-grass",
+    "common_name": "Unidentified grass (eelgrass-like)",
+    "description": "A narrow, strap-leaved grass-like plant resembling eelgrass - the broad blades and tangled thin-bladed mass that dominate most of the source photo (also filed separately as potentilla-sp_01.png), aside from a small feathery cluster in the lower left, which is a separate unidentified cinquefoil (see that entry). Also matches the bottom rows (grass-blade fragments) of the multi-specimen composite sheet filed under Valerianella locusta / Thymus serpyllum (valerianella-locusta_01.png) - same grass, different photo.",
+    "photo_filenames": [
+      "unidentified-eelgrass-like-grass_01.webp",
+      "valerianella-locusta_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Urticaceae",
+    "genus": "Urtica",
+    "species": "dioica",
+    "common_name": "Common nettle",
+    "description": "A coarse, stinging-haired perennial with toothed leaves, common in dense stands on nitrogen-rich disturbed ground.",
+    "photo_filenames": [
+      "urtica-dioica_01.webp",
+      "urtica-dioica_02.webp",
+      "urtica-dioica_03.webp",
+      "urtica-dioica_04.webp",
+      "urtica-dioica_05.webp",
+      "urtica-dioica_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Vitaceae",
+    "genus": "Parthenocissus",
+    "species": "inserta",
+    "common_name": "Thicket creeper",
+    "description": "A woody climbing vine with compound leaves that turn deep red in autumn, common scrambling over structures and trees.",
+    "photo_filenames": [
+      "parthenocissus-inserta_01.webp",
+      "parthenocissus-inserta_02.webp",
+      "parthenocissus-inserta_03.webp",
+      "parthenocissus-inserta_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "tree-willow-like",
+    "common_name": "Unidentified tree (willow-like sprig, center)",
+    "description": "The dominant element of this composite image (quercus_rubra_01.png), taking up most of the frame: a sprig of narrow, sharply serrated lance-shaped leaves on a reddish stem, most consistent with a willow (Salix sp.) but lacking catkins or bark detail to confirm. A second, unrelated plant also appears scattered through the same image (a few small toothed oval leaves) - see the companion \"small toothed leaves\" entry. This texture was originally filed as \"Quercus rubra\" (Northern red oak), but neither leaf type actually matches oak - the Zone's proper English oak (Quercus robur) is already catalogued separately with 35 confirmed texture images. Filed here as unidentified rather than guessed at species level. This is the same shared multi-plant reference sheet also filed as salix-alba-rosmarinifolia-acutifolia-pentandra_01.png (willow), acer-platanoides_04.png (maple), and populus-nigra_01.png (poplar) - see those entries for the maple and poplar portions of the same image.",
+    "photo_filenames": [
+      "quercus_rubra_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "shrub-small-toothed-leaves",
+    "common_name": "Unidentified shrub (small toothed leaves, scattered)",
+    "description": "A few small, toothed, yellow-green oval leaves scattered through the same composite image filed as quercus_rubra_01.png (the source for the \"willow-like sprig\" entry above, which dominates the rest of the frame). These are the leaves that originally suggested oak to whoever filed this texture, but the toothing and shape don't actually match Quercus - too small and simply toothed rather than lobed. Too sparse and low-detail to identify further.",
+    "photo_filenames": [
+      "quercus_rubra_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Caprifoliaceae",
+    "genus": "Dipsacus",
+    "species": "fullonum",
+    "common_name": "Wild teasel",
+    "description": "A tall biennial with spiny stems and leaves and distinctive egg-shaped, bristly seed heads that persist dried on the plant through winter - exactly what the source texture (originally filed under Achillea borealis as its first image) shows: a stand of dried, spike-covered seed heads on tall bare stems, nothing like yarrow's flat flower clusters. Reclassified accordingly. Traditionally placed in its own family Dipsacaceae; modern classifications fold that into Caprifoliaceae. Double-checked against dried-out Eryngium planum (blue eryngo) as a possible alternative: doesn't fit as well - Eryngium's flower heads are smaller and rounder with a spiny bract ruff, on branched stems, versus the elongated egg/cone-shaped heads on long unbranched stems actually shown here, which is a better match for true teasel.",
+    "photo_filenames": [
+      "achillea-borealis_01.webp",
+      "dipsacus-fullonum_web.jpg"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "forb-mixed",
+    "common_name": "Unidentified forb (mixed, unresolved)",
+    "description": "A heavily composited reference texture (originally filed as the second image under Achillea borealis) that appears to blend several different plants - grass-like blades, small pale flowers, and feathery foliage fragments are all visible - none of which match yarrow. The image is too abstracted to confidently separate or identify the individual plants shown, so it's filed here as unresolved rather than guessed at species level.",
+    "photo_filenames": [
+      "achillea-borealis_02.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": false
+  },
+  {
+    "family": "Buxaceae",
+    "genus": "Buxus",
+    "species": "sempervirens",
+    "common_name": "Common boxwood",
+    "description": "A dense, small-leaved evergreen shrub, near-universally grown as clipped hedging and topiary rather than left to its natural sprawling habit. Found at SIRCAA shaped into low border hedges and freestanding dome/spire topiary - ornamental campus landscaping, not wild Zone flora. Elsewhere the Zone rewrites biology on a whim; here, someone's biggest concern is keeping the domes symmetrical.",
+    "photo_filenames": [
+      "buxus-sempervirens_01.webp",
+      "buxus-sempervirens_02.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": true
+  },
+  {
+    "family": "Oleaceae",
+    "genus": "Ligustrum",
+    "species": "vulgare",
+    "common_name": "Wild privet",
+    "description": "A twiggy shrub with small, glossy, un-toothed oval leaves, widely planted as a foundation and hedge shrub around building entrances. Photographed at night against a SIRCAA wing entrance sign - the leaf shape and growth habit are a clean match for wild privet. The common name is the closest this species gets to living up to it: the reddest thing about it is the word \"Wild\" on its own name tag, in a Zone that has actual anomalies down the road.",
+    "photo_filenames": [
+      "ligustrum-vulgare_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": true
+  },
+  {
+    "family": "Unidentified",
+    "genus": "Unidentified",
+    "species": "fern-ornamental",
+    "common_name": "Unidentified fern (ornamental)",
+    "description": "A cultivated fern trained up a metal trellis as part of a SIRCAA green-wall planting, its fronds broader and more widely spaced than the wild bracken (Pteridium aquilinum) catalogued elsewhere - not the same species, though the exact ornamental cultivar wasn't identified from the photo alone. Whatever it is, it didn't earn that trellis by out-competing anything for real estate.",
+    "photo_filenames": [
+      "unidentified-fern-ornamental_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": true
+  },
+  {
+    "family": "Arecaceae",
+    "genus": "Dypsis",
+    "species": "lutescens",
+    "common_name": "Areca palm",
+    "description": "A clustering feather palm with yellow-green canes and arching, finely divided fronds, a common interior landscaping plant in offices worldwide. Found potted in a SIRCAA corridor, standing guard over a huddle of traffic cones. It has survived every hazard the Zone has to offer by the simple expedient of never once going outside.",
+    "photo_filenames": [
+      "dypsis-lutescens_01.webp"
+    ],
+    "anomalous": false,
+    "edible": false,
+    "ornamental": true
+  }
+]

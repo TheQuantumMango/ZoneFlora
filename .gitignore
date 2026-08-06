@@ -1,0 +1,14 @@
+# Local virtual environment - recreate with:
+#   python -m venv .venv && .venv\Scripts\pip install -r requirements.txt
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# PyInstaller build output - rebuild with: pyinstaller FieldGuide.spec
+build/
+dist/
+
+# OneDrive sync-conflict artifacts (transient, safe to ignore/delete)
+data/photos/.*
